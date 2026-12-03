@@ -76,7 +76,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/133765.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/133765.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 156183,
@@ -115,7 +117,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/133757.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/133757.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 159288,
@@ -198,7 +202,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054952.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054952.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 193763,
@@ -281,7 +287,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4326057.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4326057.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 239656,
@@ -320,7 +328,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266376.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266376.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 239678,
@@ -359,7 +369,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266376.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266376.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 251132,
@@ -442,7 +454,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7278020.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7278020.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 251190,
@@ -525,7 +539,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259233.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259233.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 268248,
@@ -608,7 +624,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487939.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487939.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 268253,
@@ -691,7 +709,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678397.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678397.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 271451,
@@ -730,7 +750,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515794.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515794.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 271460,
@@ -769,7 +791,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730300.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730300.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 271469,
@@ -808,7 +832,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739386.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739386.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 271478,
@@ -847,7 +873,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705645.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705645.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 271487,
@@ -886,7 +914,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554476.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554476.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 271496,
@@ -925,7 +955,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789855.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789855.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 271505,
@@ -964,7 +996,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678397.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678397.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 271514,
@@ -1003,7 +1037,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487939.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487939.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 271523,
@@ -1042,7 +1078,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579161.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579161.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 271532,
@@ -1081,7 +1119,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679652.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679652.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 271541,
@@ -1120,7 +1160,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520894.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520894.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 271550,
@@ -1159,7 +1201,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667307.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667307.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 271559,
@@ -1198,7 +1242,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807653.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807653.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 272225,
@@ -1234,7 +1280,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）",
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7874488.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7874488.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 272226,
@@ -1270,7 +1318,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）",
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7865329.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7865329.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 272230,
@@ -1306,7 +1356,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）",
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7876614.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7876614.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 272227,
@@ -1342,7 +1394,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7871828.jpg"
+      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7871828.jpg",
+      "armorType": null,
+      "weaponClass": null
     },
     {
       "id": 158355,
@@ -1381,7 +1435,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054953.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054953.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 159257,
@@ -1420,7 +1476,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875081.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875081.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 159303,
@@ -1459,7 +1517,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892756.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892756.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 159370,
@@ -1498,7 +1558,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054953.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054953.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 159424,
@@ -1537,7 +1599,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001435.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001435.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 193753,
@@ -1589,7 +1653,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4295886.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4295886.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 193764,
@@ -1645,7 +1711,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4095088.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4095088.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 237829,
@@ -1684,7 +1752,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7195215.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7195215.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 239032,
@@ -1736,7 +1806,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875081.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875081.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 239034,
@@ -1788,7 +1860,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054953.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054953.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 239036,
@@ -1840,7 +1914,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001435.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001435.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 239046,
@@ -1892,7 +1968,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054953.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054953.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 239048,
@@ -1948,7 +2026,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892756.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892756.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 239655,
@@ -1987,7 +2067,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266382.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266382.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 244570,
@@ -2026,7 +2108,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7287091.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7287091.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 244578,
@@ -2065,7 +2149,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082303.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082303.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 250456,
@@ -2117,7 +2203,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7444041.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7444041.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 251139,
@@ -2169,7 +2257,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252745.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252745.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 251147,
@@ -2221,7 +2311,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252745.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252745.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 251151,
@@ -2273,7 +2365,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7135735.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7135735.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 251159,
@@ -2329,7 +2423,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232471.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232471.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 251193,
@@ -2381,7 +2477,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7135735.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7135735.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 251226,
@@ -2437,7 +2535,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232471.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232471.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 251233,
@@ -2489,7 +2589,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259234.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259234.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 268221,
@@ -2541,7 +2643,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520906.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520906.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 268222,
@@ -2593,7 +2697,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515795.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515795.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 268223,
@@ -2645,7 +2751,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554477.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554477.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 268235,
@@ -2701,7 +2809,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579166.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579166.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271459,
@@ -2740,7 +2850,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515795.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515795.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271468,
@@ -2779,7 +2891,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730301.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730301.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271477,
@@ -2818,7 +2932,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739387.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739387.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271486,
@@ -2857,7 +2973,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705649.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705649.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271495,
@@ -2896,7 +3014,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554477.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554477.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271504,
@@ -2935,7 +3055,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789856.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789856.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271513,
@@ -2974,7 +3096,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678398.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678398.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271522,
@@ -3013,7 +3137,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487940.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487940.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271531,
@@ -3052,7 +3178,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579166.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579166.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271540,
@@ -3091,7 +3219,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679653.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679653.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271549,
@@ -3130,7 +3260,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520906.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520906.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271558,
@@ -3169,7 +3301,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667311.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667311.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271567,
@@ -3208,7 +3342,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807659.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807659.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271876,
@@ -3259,7 +3395,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789856.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789856.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 273785,
@@ -3311,7 +3449,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7874492.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7874492.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 273787,
@@ -3363,7 +3503,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7876615.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7876615.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 273789,
@@ -3415,7 +3557,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7871829.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7871829.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 281236,
@@ -3471,7 +3615,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678398.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678398.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 272231,
@@ -3507,7 +3653,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://icons.wowdb.com/retail/large/inv_robe_cloth_outdooramaniloa_c_01.jpg"
+      "icon": "https://icons.wowdb.com/retail/large/inv_robe_cloth_outdooramaniloa_c_01.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 272239,
@@ -3543,7 +3691,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://icons.wowdb.com/retail/large/inv_chest_leather_outdooramaniloa_c_01.jpg"
+      "icon": "https://icons.wowdb.com/retail/large/inv_chest_leather_outdooramaniloa_c_01.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 272247,
@@ -3579,7 +3729,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://icons.wowdb.com/retail/large/inv_chest_mail_outdooramaniloa_c_01.jpg"
+      "icon": "https://icons.wowdb.com/retail/large/inv_chest_mail_outdooramaniloa_c_01.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 272253,
@@ -3615,7 +3767,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7871825.jpg"
+      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7871825.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 272255,
@@ -3651,7 +3805,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://icons.wowdb.com/retail/large/inv_chest_plate_outdooramaniloa_c_01.jpg"
+      "icon": "https://icons.wowdb.com/retail/large/inv_chest_plate_outdooramaniloa_c_01.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 156327,
@@ -3690,7 +3846,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/236949.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/236949.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 159243,
@@ -3742,7 +3900,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875079.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875079.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 159259,
@@ -3794,7 +3954,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875079.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875079.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 159304,
@@ -3850,7 +4012,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892754.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892754.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 159327,
@@ -3906,7 +4070,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892754.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892754.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 159371,
@@ -3958,7 +4124,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054950.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054950.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 159388,
@@ -4010,7 +4178,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054950.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054950.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 159412,
@@ -4062,7 +4232,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001429.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001429.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 193728,
@@ -4114,7 +4286,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4633272.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4633272.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 237828,
@@ -4153,7 +4327,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7195180.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7195180.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 239654,
@@ -4192,7 +4368,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266373.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266373.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 244569,
@@ -4231,7 +4409,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7287088.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7287088.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 244577,
@@ -4270,7 +4450,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082301.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082301.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 244610,
@@ -4309,7 +4491,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082301.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082301.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 244772,
@@ -4348,7 +4532,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7287088.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7287088.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 244773,
@@ -4387,7 +4573,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082301.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082301.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 251125,
@@ -4439,7 +4627,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259231.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259231.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 251137,
@@ -4491,7 +4681,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252742.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252742.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 251145,
@@ -4543,7 +4735,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259231.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259231.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 251153,
@@ -4599,7 +4793,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232468.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232468.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 251219,
@@ -4651,7 +4847,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252742.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252742.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 268218,
@@ -4703,7 +4901,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667305.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667305.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 268233,
@@ -4755,7 +4955,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7557369.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7557369.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 268245,
@@ -4807,7 +5009,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515792.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515792.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 268247,
@@ -4863,7 +5067,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679650.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679650.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 268255,
@@ -4915,7 +5121,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807651.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807651.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 268258,
@@ -4967,7 +5175,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789853.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789853.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 268260,
@@ -5019,7 +5229,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730298.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730298.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 268261,
@@ -5075,7 +5287,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487936.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487936.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 270497,
@@ -5114,7 +5328,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7871826.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7871826.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271435,
@@ -5153,7 +5369,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520892.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520892.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271440,
@@ -5192,7 +5410,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705643.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705643.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271467,
@@ -5231,7 +5451,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730298.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730298.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271476,
@@ -5270,7 +5492,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739384.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739384.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271485,
@@ -5309,7 +5533,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705643.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705643.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271494,
@@ -5348,7 +5574,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7557369.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7557369.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271503,
@@ -5387,7 +5615,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789853.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789853.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271521,
@@ -5426,7 +5656,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487936.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487936.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271530,
@@ -5465,7 +5697,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579160.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579160.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271539,
@@ -5504,7 +5738,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679650.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679650.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271548,
@@ -5543,7 +5779,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520892.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520892.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271557,
@@ -5582,7 +5820,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667305.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667305.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271566,
@@ -5621,7 +5861,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807651.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807651.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 273777,
@@ -5673,7 +5915,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7876612.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7876612.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 272232,
@@ -5709,7 +5953,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7874486.jpg"
+      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7874486.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 272240,
@@ -5745,7 +5991,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7878580.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7878580.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 272248,
@@ -5781,7 +6029,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7871826.jpg"
+      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7871826.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 272256,
@@ -5817,7 +6067,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7876612.jpg"
+      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7876612.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 158366,
@@ -5900,7 +6152,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2000812.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2000812.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 159459,
@@ -5983,7 +6237,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2000813.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2000813.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 162544,
@@ -6066,7 +6322,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2000816.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2000816.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 240949,
@@ -6105,7 +6363,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7549155.jpg"
+      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7549155.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 240951,
@@ -6144,7 +6404,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7549150.jpg"
+      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7549150.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 250460,
@@ -6227,7 +6489,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/3536116.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/3536116.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 251136,
@@ -6310,7 +6574,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7636646.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7636646.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 251148,
@@ -6393,7 +6659,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7636660.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7636660.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 251194,
@@ -6476,7 +6744,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7578284.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7578284.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 251513,
@@ -6515,7 +6785,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7549154.jpg"
+      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7549154.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 252258,
@@ -6598,7 +6870,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7636586.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7636586.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 268249,
@@ -6681,7 +6955,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7866597.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7866597.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 268252,
@@ -6764,7 +7040,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7866608.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7866608.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 268266,
@@ -6847,7 +7125,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1391765.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1391765.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 272148,
@@ -6883,7 +7163,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）",
-      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7866607.jpg"
+      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7866607.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 272150,
@@ -6919,7 +7201,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）",
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/804965.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/804965.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 273792,
@@ -7002,7 +7286,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7866600.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7866600.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 281029,
@@ -7085,7 +7371,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/8268560.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/8268560.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 159247,
@@ -7137,7 +7425,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875082.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875082.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 159312,
@@ -7193,7 +7483,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892757.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892757.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 159337,
@@ -7249,7 +7541,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892757.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892757.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 159413,
@@ -7301,7 +7595,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2019431.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2019431.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 159437,
@@ -7340,7 +7636,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2019431.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2019431.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 160213,
@@ -7392,7 +7690,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054954.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054954.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 193752,
@@ -7444,7 +7744,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4326059.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4326059.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 193758,
@@ -7500,7 +7802,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4095089.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4095089.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 237836,
@@ -7539,7 +7843,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7195216.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7195216.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 239653,
@@ -7578,7 +7884,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266378.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266378.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 244575,
@@ -7617,7 +7925,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7287092.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7287092.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 244583,
@@ -7656,7 +7966,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082304.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082304.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 251124,
@@ -7712,7 +8024,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232472.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232472.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 251129,
@@ -7764,7 +8078,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252746.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252746.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 251152,
@@ -7816,7 +8132,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259235.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259235.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 251165,
@@ -7868,7 +8186,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259235.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259235.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 251197,
@@ -7920,7 +8240,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7135736.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7135736.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 251214,
@@ -7972,7 +8294,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7135736.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7135736.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 251221,
@@ -8024,7 +8348,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7135736.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7135736.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 268220,
@@ -8076,7 +8402,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730302.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730302.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 268234,
@@ -8132,7 +8460,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679654.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679654.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 268238,
@@ -8184,7 +8514,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789857.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789857.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 268243,
@@ -8236,7 +8568,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520895.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520895.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 270494,
@@ -8275,7 +8609,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7871830.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7871830.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271457,
@@ -8314,7 +8650,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515796.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515796.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271466,
@@ -8353,7 +8691,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730302.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730302.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271475,
@@ -8392,7 +8732,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739388.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739388.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271484,
@@ -8431,7 +8773,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705646.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705646.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271493,
@@ -8470,7 +8814,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554478.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554478.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271502,
@@ -8509,7 +8855,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789857.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789857.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271511,
@@ -8548,7 +8896,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678399.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678399.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271520,
@@ -8587,7 +8937,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487941.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487941.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271529,
@@ -8626,7 +8978,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579163.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579163.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271538,
@@ -8665,7 +9019,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679654.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679654.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271547,
@@ -8704,7 +9060,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520895.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520895.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271556,
@@ -8743,7 +9101,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667308.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667308.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271565,
@@ -8782,7 +9142,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807654.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807654.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 273773,
@@ -8834,7 +9196,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7874490.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7874490.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 281238,
@@ -8886,7 +9250,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554478.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554478.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 272233,
@@ -8922,7 +9288,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7874490.jpg"
+      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7874490.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 272241,
@@ -8958,7 +9326,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7865322.jpg"
+      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7865322.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 272249,
@@ -8994,7 +9364,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://icons.wowdb.com/retail/large/inv_glove_mail_outdooramaniloa_c_01.jpg"
+      "icon": "https://icons.wowdb.com/retail/large/inv_glove_mail_outdooramaniloa_c_01.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 272257,
@@ -9030,7 +9402,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://render.worldofwarcraft.com/kr/icons/56/7876616.jpg"
+      "icon": "https://render.worldofwarcraft.com/kr/icons/56/7876616.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 159236,
@@ -9069,7 +9443,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875083.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875083.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 159318,
@@ -9108,7 +9484,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892758.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892758.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 159374,
@@ -9147,7 +9525,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054955.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054955.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 159422,
@@ -9186,7 +9566,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2019432.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2019432.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 193751,
@@ -9242,7 +9624,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4095090.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4095090.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 193765,
@@ -9294,7 +9678,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4326060.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4326060.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 237832,
@@ -9333,7 +9719,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7195217.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7195217.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 239033,
@@ -9389,7 +9777,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892758.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892758.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 239035,
@@ -9441,7 +9831,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054955.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054955.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 239047,
@@ -9493,7 +9885,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875083.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875083.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 239050,
@@ -9545,7 +9939,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2019432.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2019432.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 239652,
@@ -9584,7 +9980,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266379.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266379.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 244579,
@@ -9623,7 +10021,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082305.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082305.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 244745,
@@ -9662,7 +10062,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/133149.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/133149.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 244746,
@@ -9701,7 +10103,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/133149.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/133149.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 250458,
@@ -9753,7 +10157,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7382330.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7382330.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 250459,
@@ -9805,7 +10211,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7371093.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7371093.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 251126,
@@ -9857,7 +10265,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7135737.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7135737.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 251140,
@@ -9913,7 +10323,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232473.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232473.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 251158,
@@ -9965,7 +10377,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259236.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259236.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 251199,
@@ -10017,7 +10431,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252747.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252747.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 251220,
@@ -10069,7 +10485,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259236.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259236.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 251229,
@@ -10121,7 +10539,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7383546.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7383546.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 251232,
@@ -10173,7 +10593,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252747.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252747.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 268219,
@@ -10229,7 +10651,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678400.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678400.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 268229,
@@ -10281,7 +10705,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739389.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739389.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 268230,
@@ -10333,7 +10759,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705647.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705647.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 268242,
@@ -10385,7 +10813,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667309.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667309.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271441,
@@ -10424,7 +10854,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554479.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554479.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271456,
@@ -10463,7 +10895,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515797.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515797.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271465,
@@ -10502,7 +10936,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730303.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730303.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271474,
@@ -10541,7 +10977,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739389.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739389.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271483,
@@ -10580,7 +11018,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705647.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705647.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271492,
@@ -10619,7 +11059,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554479.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554479.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271501,
@@ -10658,7 +11100,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789849.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789849.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271510,
@@ -10697,7 +11141,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678400.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678400.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271519,
@@ -10736,7 +11182,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487942.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487942.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271528,
@@ -10775,7 +11223,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579164.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579164.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271537,
@@ -10814,7 +11264,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679655.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679655.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271546,
@@ -10853,7 +11305,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520904.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520904.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271555,
@@ -10892,7 +11346,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667309.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667309.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271564,
@@ -10931,7 +11387,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807656.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807656.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271874,
@@ -10982,7 +11440,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520904.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520904.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271875,
@@ -11037,7 +11497,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579164.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579164.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 273791,
@@ -11093,7 +11555,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7865323.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7865323.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 277792,
@@ -11132,7 +11596,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7874491.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7874491.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 281239,
@@ -11184,7 +11650,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515797.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515797.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 272234,
@@ -11220,7 +11688,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://icons.wowdb.com/retail/large/inv_helm_cloth_outdooramaniloa_c_01.jpg"
+      "icon": "https://icons.wowdb.com/retail/large/inv_helm_cloth_outdooramaniloa_c_01.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 272242,
@@ -11256,7 +11726,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://icons.wowdb.com/retail/large/inv_helm_leather_outdooramaniloa_c_01.jpg"
+      "icon": "https://icons.wowdb.com/retail/large/inv_helm_leather_outdooramaniloa_c_01.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 272250,
@@ -11292,7 +11764,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://icons.wowdb.com/retail/large/inv_helm_mail_outdooramaniloa_c_01.jpg"
+      "icon": "https://icons.wowdb.com/retail/large/inv_helm_mail_outdooramaniloa_c_01.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 272258,
@@ -11328,7 +11802,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://icons.wowdb.com/retail/large/inv_helm_plate_outdooramaniloa_c_01.jpg"
+      "icon": "https://icons.wowdb.com/retail/large/inv_helm_plate_outdooramaniloa_c_01.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 159234,
@@ -11380,7 +11856,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875084.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875084.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 159313,
@@ -11436,7 +11914,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892759.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892759.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 159329,
@@ -11492,7 +11972,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892759.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892759.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 159375,
@@ -11544,7 +12026,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054956.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054956.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 159435,
@@ -11596,7 +12080,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2019433.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2019433.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 193750,
@@ -11648,7 +12134,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4182962.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4182962.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 193759,
@@ -11700,7 +12188,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4326061.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4326061.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 239651,
@@ -11739,7 +12229,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266381.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266381.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 244574,
@@ -11778,7 +12270,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7287094.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7287094.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 244582,
@@ -11817,7 +12311,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082306.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082306.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 250457,
@@ -11873,7 +12369,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7388208.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7388208.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 251130,
@@ -11929,7 +12427,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232474.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232474.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 251141,
@@ -11981,7 +12481,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259237.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259237.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 251160,
@@ -12033,7 +12535,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252748.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252748.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 251182,
@@ -12085,7 +12589,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7135738.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7135738.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 251198,
@@ -12141,7 +12647,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232474.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232474.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 268224,
@@ -12193,7 +12701,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515798.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515798.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 268225,
@@ -12249,7 +12759,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487943.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487943.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 268236,
@@ -12301,7 +12813,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667310.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667310.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 268237,
@@ -12353,7 +12867,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789850.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789850.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271455,
@@ -12392,7 +12908,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515798.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515798.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271464,
@@ -12431,7 +12949,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730304.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730304.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271473,
@@ -12470,7 +12990,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739390.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739390.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271482,
@@ -12509,7 +13031,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705648.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705648.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271491,
@@ -12548,7 +13072,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7557370.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7557370.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271500,
@@ -12587,7 +13113,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789850.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789850.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271509,
@@ -12626,7 +13154,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678401.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678401.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271518,
@@ -12665,7 +13195,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487943.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487943.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271527,
@@ -12704,7 +13236,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579165.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579165.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271536,
@@ -12743,7 +13277,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679656.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679656.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271545,
@@ -12782,7 +13318,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520905.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520905.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271554,
@@ -12821,7 +13359,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667310.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667310.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271563,
@@ -12860,7 +13400,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807657.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807657.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271878,
@@ -12911,7 +13453,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739390.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739390.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 273776,
@@ -12963,7 +13507,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7876609.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7876609.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 273786,
@@ -13015,7 +13561,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7875759.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7875759.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 281235,
@@ -13067,7 +13615,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807657.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807657.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 272235,
@@ -13103,7 +13653,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7875759.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7875759.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 272243,
@@ -13139,7 +13691,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://render.worldofwarcraft.com/tw/icons/56/7878579.jpg"
+      "icon": "https://render.worldofwarcraft.com/tw/icons/56/7878579.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 272251,
@@ -13175,7 +13729,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7871823.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7871823.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 272259,
@@ -13211,7 +13767,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://icons.wowdb.com/retail/large/inv_pant_plate_outdooramaniloa_c_01.jpg"
+      "icon": "https://icons.wowdb.com/retail/large/inv_pant_plate_outdooramaniloa_c_01.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 158369,
@@ -13266,7 +13824,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/652954.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/652954.jpg",
+      "armorType": null,
+      "weaponClass": "1HMace"
     },
     {
       "id": 158370,
@@ -13314,7 +13874,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1661206.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1661206.jpg",
+      "armorType": null,
+      "weaponClass": "Polearm"
     },
     {
       "id": 158373,
@@ -13360,7 +13922,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1881362.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1881362.jpg",
+      "armorType": null,
+      "weaponClass": "1HSword"
     },
     {
       "id": 158714,
@@ -13409,7 +13973,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1881362.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1881362.jpg",
+      "armorType": null,
+      "weaponClass": "1HSword"
     },
     {
       "id": 159136,
@@ -13455,7 +14021,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "dagger",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1851453.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1851453.jpg",
+      "armorType": null,
+      "weaponClass": "Dagger"
     },
     {
       "id": 159137,
@@ -13515,7 +14083,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "dagger",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1851453.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1851453.jpg",
+      "armorType": null,
+      "weaponClass": "Dagger"
     },
     {
       "id": 159636,
@@ -13575,7 +14145,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1881363.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1881363.jpg",
+      "armorType": null,
+      "weaponClass": "Staff"
     },
     {
       "id": 159637,
@@ -13620,7 +14192,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1968573.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1968573.jpg",
+      "armorType": null,
+      "weaponClass": "Bow"
     },
     {
       "id": 159642,
@@ -13668,7 +14242,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1722659.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1722659.jpg",
+      "armorType": null,
+      "weaponClass": "Polearm"
     },
     {
       "id": 159643,
@@ -13713,7 +14289,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/648016.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/648016.jpg",
+      "armorType": null,
+      "weaponClass": "Crossbow"
     },
     {
       "id": 159644,
@@ -13759,7 +14337,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1848077.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1848077.jpg",
+      "armorType": null,
+      "weaponClass": "2HSword"
     },
     {
       "id": 159645,
@@ -13806,7 +14386,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1966623.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1966623.jpg",
+      "armorType": null,
+      "weaponClass": "1HMace"
     },
     {
       "id": 160216,
@@ -13861,7 +14443,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1881362.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1881362.jpg",
+      "armorType": null,
+      "weaponClass": "1HSword"
     },
     {
       "id": 193755,
@@ -13910,7 +14494,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4394687.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4394687.jpg",
+      "armorType": null,
+      "weaponClass": "2HAxe"
     },
     {
       "id": 193756,
@@ -13956,7 +14542,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "dagger",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4327583.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4327583.jpg",
+      "armorType": null,
+      "weaponClass": "Dagger"
     },
     {
       "id": 193761,
@@ -14016,7 +14604,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4420063.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4420063.jpg",
+      "armorType": null,
+      "weaponClass": "Staff"
     },
     {
       "id": 193767,
@@ -14063,7 +14653,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4266751.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4266751.jpg",
+      "armorType": null,
+      "weaponClass": "1HMace"
     },
     {
       "id": 237837,
@@ -14102,7 +14694,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "dagger",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7517186.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7517186.jpg",
+      "armorType": null,
+      "weaponClass": "Dagger"
     },
     {
       "id": 237838,
@@ -14141,7 +14735,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "dagger",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7091028.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7091028.jpg",
+      "armorType": null,
+      "weaponClass": "Dagger"
     },
     {
       "id": 237839,
@@ -14180,7 +14776,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7139837.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7139837.jpg",
+      "armorType": null,
+      "weaponClass": "1HSword"
     },
     {
       "id": 237840,
@@ -14219,7 +14817,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7151971.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7151971.jpg",
+      "armorType": null,
+      "weaponClass": "Offhand"
     },
     {
       "id": 237841,
@@ -14258,7 +14858,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7281355.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7281355.jpg",
+      "armorType": null,
+      "weaponClass": "1HMace"
     },
     {
       "id": 237843,
@@ -14297,7 +14899,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7139837.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7139837.jpg",
+      "armorType": null,
+      "weaponClass": "1HSword"
     },
     {
       "id": 237845,
@@ -14336,7 +14940,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7065188.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7065188.jpg",
+      "armorType": null,
+      "weaponClass": "Fist"
     },
     {
       "id": 237846,
@@ -14375,7 +14981,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7118838.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7118838.jpg",
+      "armorType": null,
+      "weaponClass": "2HSword"
     },
     {
       "id": 237847,
@@ -14414,7 +15022,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7303256.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7303256.jpg",
+      "armorType": null,
+      "weaponClass": "Polearm"
     },
     {
       "id": 237849,
@@ -14453,7 +15063,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/517163.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/517163.jpg",
+      "armorType": null,
+      "weaponClass": "2HMace"
     },
     {
       "id": 237850,
@@ -14492,7 +15104,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7260419.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7260419.jpg",
+      "armorType": null,
+      "weaponClass": "1HAxe"
     },
     {
       "id": 244179,
@@ -14531,7 +15145,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/135487.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/135487.jpg",
+      "armorType": null,
+      "weaponClass": "Wand"
     },
     {
       "id": 245770,
@@ -14570,7 +15186,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7287363.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7287363.jpg",
+      "armorType": null,
+      "weaponClass": "Staff"
     },
     {
       "id": 245771,
@@ -14609,7 +15227,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/6936235.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/6936235.jpg",
+      "armorType": null,
+      "weaponClass": "Staff"
     },
     {
       "id": 250448,
@@ -14669,7 +15289,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/6994496.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/6994496.jpg",
+      "armorType": null,
+      "weaponClass": "Staff"
     },
     {
       "id": 250449,
@@ -14715,7 +15337,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "dagger",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7012521.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7012521.jpg",
+      "armorType": null,
+      "weaponClass": "Dagger"
     },
     {
       "id": 250450,
@@ -14760,7 +15384,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/6989930.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/6989930.jpg",
+      "armorType": null,
+      "weaponClass": "Bow"
     },
     {
       "id": 250451,
@@ -14810,7 +15436,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7260419.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7260419.jpg",
+      "armorType": null,
+      "weaponClass": "1HAxe"
     },
     {
       "id": 250452,
@@ -14865,7 +15493,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7009471.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7009471.jpg",
+      "armorType": null,
+      "weaponClass": "1HSword"
     },
     {
       "id": 250453,
@@ -14911,7 +15541,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7281355.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7281355.jpg",
+      "armorType": null,
+      "weaponClass": "1HMace"
     },
     {
       "id": 250454,
@@ -14960,7 +15592,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/6994475.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/6994475.jpg",
+      "armorType": null,
+      "weaponClass": "2HAxe"
     },
     {
       "id": 250455,
@@ -15008,7 +15642,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7117445.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7117445.jpg",
+      "armorType": null,
+      "weaponClass": "Polearm"
     },
     {
       "id": 251123,
@@ -15068,7 +15704,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7287363.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7287363.jpg",
+      "armorType": null,
+      "weaponClass": "Staff"
     },
     {
       "id": 251128,
@@ -15114,7 +15752,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "dagger",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7009181.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7009181.jpg",
+      "armorType": null,
+      "weaponClass": "Dagger"
     },
     {
       "id": 251134,
@@ -15163,7 +15803,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7231718.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7231718.jpg",
+      "armorType": null,
+      "weaponClass": "2HAxe"
     },
     {
       "id": 251143,
@@ -15212,7 +15854,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7065188.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7065188.jpg",
+      "armorType": null,
+      "weaponClass": "Fist"
     },
     {
       "id": 251149,
@@ -15260,7 +15904,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/6929479.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/6929479.jpg",
+      "armorType": null,
+      "weaponClass": "Polearm"
     },
     {
       "id": 251156,
@@ -15320,7 +15966,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/6989931.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/6989931.jpg",
+      "armorType": null,
+      "weaponClass": "Staff"
     },
     {
       "id": 251180,
@@ -15366,7 +16014,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "dagger",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7012521.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7012521.jpg",
+      "armorType": null,
+      "weaponClass": "Dagger"
     },
     {
       "id": 251181,
@@ -15415,7 +16065,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7117445.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7117445.jpg",
+      "armorType": null,
+      "weaponClass": "Polearm"
     },
     {
       "id": 251186,
@@ -15464,7 +16116,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7065188.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7065188.jpg",
+      "armorType": null,
+      "weaponClass": "Fist"
     },
     {
       "id": 251187,
@@ -15509,7 +16163,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7355019.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7355019.jpg",
+      "armorType": null,
+      "weaponClass": "Crossbow"
     },
     {
       "id": 251188,
@@ -15561,7 +16217,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7412480.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7412480.jpg",
+      "armorType": null,
+      "weaponClass": "Wand"
     },
     {
       "id": 251192,
@@ -15609,7 +16267,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/6936235.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/6936235.jpg",
+      "armorType": null,
+      "weaponClass": "Staff"
     },
     {
       "id": 251195,
@@ -15655,7 +16315,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/6913914.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/6913914.jpg",
+      "armorType": null,
+      "weaponClass": "1HSword"
     },
     {
       "id": 251218,
@@ -15701,7 +16363,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/6994479.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/6994479.jpg",
+      "armorType": null,
+      "weaponClass": "1HSword"
     },
     {
       "id": 251224,
@@ -15751,7 +16415,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/6981232.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/6981232.jpg",
+      "armorType": null,
+      "weaponClass": "1HAxe"
     },
     {
       "id": 251225,
@@ -15811,7 +16477,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "dagger",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7065189.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7065189.jpg",
+      "armorType": null,
+      "weaponClass": "Dagger"
     },
     {
       "id": 251230,
@@ -15860,7 +16528,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/6994512.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/6994512.jpg",
+      "armorType": null,
+      "weaponClass": "Polearm"
     },
     {
       "id": 251231,
@@ -15906,7 +16576,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/6936237.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/6936237.jpg",
+      "armorType": null,
+      "weaponClass": "Offhand"
     },
     {
       "id": 268198,
@@ -15955,7 +16627,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7576051.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7576051.jpg",
+      "armorType": null,
+      "weaponClass": "2HMace"
     },
     {
       "id": 268199,
@@ -16003,7 +16677,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7552246.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7552246.jpg",
+      "armorType": null,
+      "weaponClass": "Staff"
     },
     {
       "id": 268200,
@@ -16048,7 +16724,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7476193.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7476193.jpg",
+      "armorType": null,
+      "weaponClass": "Gun"
     },
     {
       "id": 268201,
@@ -16094,7 +16772,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7499262.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7499262.jpg",
+      "armorType": null,
+      "weaponClass": "Offhand"
     },
     {
       "id": 268202,
@@ -16139,7 +16819,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7723761.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7723761.jpg",
+      "armorType": null,
+      "weaponClass": "1HSword"
     },
     {
       "id": 268203,
@@ -16199,7 +16881,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "dagger",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515621.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515621.jpg",
+      "armorType": null,
+      "weaponClass": "Dagger"
     },
     {
       "id": 268204,
@@ -16245,7 +16929,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "dagger",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7701065.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7701065.jpg",
+      "armorType": null,
+      "weaponClass": "Dagger"
     },
     {
       "id": 268205,
@@ -16305,7 +16991,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7502501.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7502501.jpg",
+      "armorType": null,
+      "weaponClass": "Staff"
     },
     {
       "id": 268206,
@@ -16352,7 +17040,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7502390.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7502390.jpg",
+      "armorType": null,
+      "weaponClass": "1HMace"
     },
     {
       "id": 268207,
@@ -16396,7 +17086,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7488509.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7488509.jpg",
+      "armorType": null,
+      "weaponClass": "Bow"
     },
     {
       "id": 268208,
@@ -16442,7 +17134,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7736101.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7736101.jpg",
+      "armorType": null,
+      "weaponClass": "1HAxe"
     },
     {
       "id": 268209,
@@ -16495,7 +17189,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7736101.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7736101.jpg",
+      "armorType": null,
+      "weaponClass": "1HAxe"
     },
     {
       "id": 268210,
@@ -16550,7 +17246,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7502390.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7502390.jpg",
+      "armorType": null,
+      "weaponClass": "1HMace"
     },
     {
       "id": 268211,
@@ -16605,7 +17303,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7723761.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7723761.jpg",
+      "armorType": null,
+      "weaponClass": "1HSword"
     },
     {
       "id": 268213,
@@ -16655,7 +17355,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7455434.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7455434.jpg",
+      "armorType": null,
+      "weaponClass": "2HAxe"
     },
     {
       "id": 268214,
@@ -16704,7 +17406,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7506565.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7506565.jpg",
+      "armorType": null,
+      "weaponClass": "2HSword"
     },
     {
       "id": 268215,
@@ -16751,7 +17455,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7480487.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7480487.jpg",
+      "armorType": null,
+      "weaponClass": "Polearm"
     },
     {
       "id": 268264,
@@ -16797,7 +17503,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "dagger",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515621.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515621.jpg",
+      "armorType": null,
+      "weaponClass": "Dagger"
     },
     {
       "id": 270822,
@@ -16836,7 +17544,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "dagger",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515621.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515621.jpg",
+      "armorType": null,
+      "weaponClass": "Dagger"
     },
     {
       "id": 270930,
@@ -16885,7 +17595,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7530467.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7530467.jpg",
+      "armorType": null,
+      "weaponClass": "Fist"
     },
     {
       "id": 271092,
@@ -16944,7 +17656,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "dagger",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7850590.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7850590.jpg",
+      "armorType": null,
+      "weaponClass": "Dagger"
     },
     {
       "id": 271093,
@@ -16989,7 +17703,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "dagger",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7578560.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7578560.jpg",
+      "armorType": null,
+      "weaponClass": "Dagger"
     },
     {
       "id": 271680,
@@ -17034,7 +17750,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/5342966.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/5342966.jpg",
+      "armorType": null,
+      "weaponClass": "Gun"
     },
     {
       "id": 273778,
@@ -17094,7 +17812,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "dagger",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7893615.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7893615.jpg",
+      "armorType": null,
+      "weaponClass": "Dagger"
     },
     {
       "id": 273780,
@@ -17145,7 +17865,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7674304.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7674304.jpg",
+      "armorType": null,
+      "weaponClass": "1HAxe"
     },
     {
       "id": 273782,
@@ -17194,7 +17916,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7651212.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7651212.jpg",
+      "armorType": null,
+      "weaponClass": "Polearm"
     },
     {
       "id": 273783,
@@ -17242,7 +17966,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7761089.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7761089.jpg",
+      "armorType": null,
+      "weaponClass": "Staff"
     },
     {
       "id": 273784,
@@ -17287,7 +18013,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7700598.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7700598.jpg",
+      "armorType": null,
+      "weaponClass": "Bow"
     },
     {
       "id": 273793,
@@ -17333,7 +18061,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7672957.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7672957.jpg",
+      "armorType": null,
+      "weaponClass": "Offhand"
     },
     {
       "id": 275070,
@@ -17379,7 +18109,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "dagger",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7893615.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7893615.jpg",
+      "armorType": null,
+      "weaponClass": "Dagger"
     },
     {
       "id": 280799,
@@ -17425,7 +18157,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "twoHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7350841.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7350841.jpg",
+      "armorType": null,
+      "weaponClass": "2HSword"
     },
     {
       "id": 281056,
@@ -17480,7 +18214,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": "oneHand",
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7490210.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7490210.jpg",
+      "armorType": null,
+      "weaponClass": "1HSword"
     },
     {
       "id": 240950,
@@ -17519,7 +18255,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7549118.jpg"
+      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7549118.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 240952,
@@ -17558,7 +18296,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7549119.jpg"
+      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7549119.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 250461,
@@ -17641,7 +18381,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1360001.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1360001.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 251142,
@@ -17724,7 +18466,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7636611.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7636611.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 251173,
@@ -17807,7 +18551,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7636649.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7636649.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 251234,
@@ -17890,7 +18636,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7636583.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7636583.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 266314,
@@ -17929,7 +18677,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://icons.wowdb.com/retail/large/inv_112_raidtrinkets_necklace01_etherealnontechnologicalstyle_terra.jpg"
+      "icon": "https://icons.wowdb.com/retail/large/inv_112_raidtrinkets_necklace01_etherealnontechnologicalstyle_terra.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 268250,
@@ -18012,7 +18762,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7866585.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7866585.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 268251,
@@ -18095,7 +18847,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7866583.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7866583.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 268265,
@@ -18180,7 +18934,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7866590.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7866590.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 270534,
@@ -18219,7 +18975,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7866590.jpg"
+      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7866590.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 271638,
@@ -18258,7 +19016,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/kr/icons/56/7866580.jpg"
+      "icon": "https://render.worldofwarcraft.com/kr/icons/56/7866580.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 273781,
@@ -18341,7 +19101,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7866594.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7866594.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 159664,
@@ -18389,7 +19151,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1778307.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1778307.jpg",
+      "armorType": null,
+      "weaponClass": "Shield"
     },
     {
       "id": 159667,
@@ -18447,7 +19211,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1924157.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1924157.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 193754,
@@ -18495,7 +19261,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4549844.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4549844.jpg",
+      "armorType": null,
+      "weaponClass": "Shield"
     },
     {
       "id": 193766,
@@ -18553,7 +19321,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4526077.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4526077.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 237831,
@@ -18592,7 +19362,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7369044.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7369044.jpg",
+      "armorType": null,
+      "weaponClass": "Shield"
     },
     {
       "id": 245769,
@@ -18631,7 +19403,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7431122.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7431122.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 250446,
@@ -18679,7 +19453,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7523136.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7523136.jpg",
+      "armorType": null,
+      "weaponClass": "Shield"
     },
     {
       "id": 250447,
@@ -18737,7 +19513,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7319164.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7319164.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 251150,
@@ -18785,7 +19563,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7392266.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7392266.jpg",
+      "armorType": null,
+      "weaponClass": "Shield"
     },
     {
       "id": 251191,
@@ -18843,7 +19623,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7431122.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7431122.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 251196,
@@ -18891,7 +19673,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7442214.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7442214.jpg",
+      "armorType": null,
+      "weaponClass": "Shield"
     },
     {
       "id": 268196,
@@ -18939,7 +19723,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7553253.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7553253.jpg",
+      "armorType": null,
+      "weaponClass": "Shield"
     },
     {
       "id": 268197,
@@ -18997,7 +19783,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7500005.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7500005.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 268262,
@@ -19045,7 +19833,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7553253.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7553253.jpg",
+      "armorType": null,
+      "weaponClass": "Shield"
     },
     {
       "id": 268263,
@@ -19103,7 +19893,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7500005.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7500005.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 270847,
@@ -19142,7 +19934,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7500005.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7500005.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 270848,
@@ -19181,7 +19975,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7500005.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7500005.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 271681,
@@ -19239,7 +20035,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7431122.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7431122.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 273779,
@@ -19297,7 +20095,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7651189.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7651189.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 158344,
@@ -19336,7 +20136,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875085.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875085.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 159254,
@@ -19375,7 +20177,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875085.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875085.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 159368,
@@ -19414,7 +20218,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054806.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054806.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 159423,
@@ -19453,7 +20259,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001440.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001440.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 159439,
@@ -19492,7 +20300,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001440.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001440.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 237835,
@@ -19531,7 +20341,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7195219.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7195219.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 239031,
@@ -19583,7 +20395,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875085.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875085.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 239037,
@@ -19635,7 +20449,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001440.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001440.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 239045,
@@ -19687,7 +20503,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875085.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875085.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 239049,
@@ -19739,7 +20557,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054806.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054806.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 239051,
@@ -19791,7 +20611,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001440.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001440.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 239650,
@@ -19830,7 +20652,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266384.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266384.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 244572,
@@ -19869,7 +20693,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7287095.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7287095.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 244580,
@@ -19908,7 +20734,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082307.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082307.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 251131,
@@ -19960,7 +20788,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259238.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259238.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 251138,
@@ -20012,7 +20842,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7135739.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7135739.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 251146,
@@ -20068,7 +20900,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232475.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232475.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 251184,
@@ -20120,7 +20954,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259238.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259238.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 251223,
@@ -20176,7 +21012,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232475.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232475.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 251227,
@@ -20228,7 +21066,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252749.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252749.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 268226,
@@ -20280,7 +21120,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730305.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730305.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 268231,
@@ -20332,7 +21174,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705650.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705650.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 268241,
@@ -20384,7 +21228,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807660.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807660.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 268246,
@@ -20440,7 +21286,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679657.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679657.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 270623,
@@ -20479,7 +21327,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807660.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807660.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271434,
@@ -20518,7 +21368,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667312.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667312.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271444,
@@ -20557,7 +21409,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739391.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739391.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271454,
@@ -20596,7 +21450,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515799.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515799.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271463,
@@ -20635,7 +21491,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730305.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730305.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271472,
@@ -20674,7 +21532,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739391.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739391.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271481,
@@ -20713,7 +21573,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705650.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705650.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271490,
@@ -20752,7 +21614,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554481.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554481.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271499,
@@ -20791,7 +21655,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789851.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789851.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271508,
@@ -20830,7 +21696,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678402.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678402.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271517,
@@ -20869,7 +21737,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487944.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487944.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271526,
@@ -20908,7 +21778,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579167.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579167.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271535,
@@ -20947,7 +21819,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679657.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679657.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271544,
@@ -20986,7 +21860,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520907.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520907.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271553,
@@ -21025,7 +21901,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667312.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667312.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271562,
@@ -21064,7 +21942,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807660.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807660.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 272252,
@@ -21100,7 +21980,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）",
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7871824.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7871824.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 273774,
@@ -21156,7 +22038,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7865325.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7865325.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 272236,
@@ -21192,7 +22076,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://icons.wowdb.com/retail/large/inv_shoulder_cloth_outdooramaniloa_c_01.jpg"
+      "icon": "https://icons.wowdb.com/retail/large/inv_shoulder_cloth_outdooramaniloa_c_01.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 272244,
@@ -21228,7 +22114,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7865325.jpg"
+      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7865325.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 272260,
@@ -21264,7 +22152,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7876610.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7876610.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 158367,
@@ -21312,7 +22202,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/134043.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/134043.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 158368,
@@ -21364,7 +22256,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1658496.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1658496.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 158374,
@@ -21414,7 +22308,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1528676.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1528676.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 159617,
@@ -21467,7 +22363,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2103819.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2103819.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 159618,
@@ -21513,7 +22411,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/463527.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/463527.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 193748,
@@ -21562,7 +22462,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4638716.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4638716.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 193757,
@@ -21642,7 +22544,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4509422.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4509422.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 193762,
@@ -21692,7 +22596,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4638646.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4638646.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 246304,
@@ -21731,7 +22637,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7549067.jpg"
+      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7549067.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 248583,
@@ -21770,7 +22678,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1379244.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1379244.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 250214,
@@ -21844,7 +22754,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/132862.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/132862.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 250215,
@@ -21916,7 +22828,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/3566841.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/3566841.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 250224,
@@ -21970,7 +22884,9 @@ window.WOW_REAL_DATA = {
       },
       "weaponType": null,
       "ilvlNote": "属性数值待补全（MythicDrake 未收录该条目属性）；属性为 Equip 触发效果，非常驻",
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1097742.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1097742.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 250225,
@@ -22023,7 +22939,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2178828.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2178828.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 250228,
@@ -22084,7 +23002,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/3566862.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/3566862.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 250229,
@@ -22134,7 +23054,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7578259.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7578259.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 250238,
@@ -22182,7 +23104,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7578263.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7578263.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 250243,
@@ -22228,7 +23152,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/841218.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/841218.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 250244,
@@ -22276,7 +23202,9 @@ window.WOW_REAL_DATA = {
       },
       "weaponType": null,
       "ilvlNote": "属性数值待补全（MythicDrake 未收录该条目属性）；属性为 Equip 触发效果，非常驻",
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7578261.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7578261.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 250245,
@@ -22322,7 +23250,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/656595.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/656595.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 250248,
@@ -22369,7 +23299,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1029746.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1029746.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 250254,
@@ -22416,7 +23348,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7578262.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7578262.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 250255,
@@ -22463,7 +23397,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1135365.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1135365.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 250259,
@@ -22530,7 +23466,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/134218.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/134218.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 250462,
@@ -22610,7 +23548,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/255126.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/255126.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 251792,
@@ -22649,7 +23589,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7636692.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7636692.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 270160,
@@ -22695,7 +23637,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/6361206.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/6361206.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 270161,
@@ -22747,7 +23691,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7956745.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7956745.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 270162,
@@ -22794,7 +23740,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7956752.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7956752.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 270163,
@@ -22842,7 +23790,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7956757.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7956757.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 270164,
@@ -22922,7 +23872,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4549224.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4549224.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 270165,
@@ -22983,7 +23935,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7956747.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7956747.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 270166,
@@ -23033,7 +23987,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/6011948.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/6011948.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 270167,
@@ -23094,7 +24050,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1020350.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1020350.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 270168,
@@ -23163,7 +24121,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4638540.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4638540.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 270169,
@@ -23224,7 +24184,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1001629.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1001629.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 270170,
@@ -23276,7 +24238,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/6012071.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/6012071.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 270171,
@@ -23325,7 +24289,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/6011929.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/6011929.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 270173,
@@ -23386,7 +24352,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7956755.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7956755.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 270174,
@@ -23434,7 +24402,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/237237.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/237237.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 270175,
@@ -23497,7 +24467,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7956750.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7956750.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 270558,
@@ -23536,7 +24508,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/eu/icons/56/134501.jpg"
+      "icon": "https://render.worldofwarcraft.com/eu/icons/56/134501.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 270605,
@@ -23575,7 +24549,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1322720.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1322720.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 273649,
@@ -23634,7 +24610,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1360043.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1360043.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 273794,
@@ -23686,7 +24664,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7956742.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7956742.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 273795,
@@ -23734,7 +24714,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7956734.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7956734.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 273796,
@@ -23814,7 +24796,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7956740.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7956740.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 273797,
@@ -23869,7 +24853,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7956733.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7956733.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 274493,
@@ -23908,7 +24894,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://icons.wowdb.com/retail/large/ability_fomor_boss_rune_green.jpg"
+      "icon": "https://icons.wowdb.com/retail/large/ability_fomor_boss_rune_green.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 280617,
@@ -23954,7 +24942,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/8268569.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/8268569.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 280835,
@@ -24001,7 +24991,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/8268562.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/8268562.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 281215,
@@ -24068,7 +25060,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/8268563.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/8268563.jpg",
+      "armorType": null,
+      "weaponClass": "OffhandFrill"
     },
     {
       "id": 159255,
@@ -24120,7 +25114,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875078.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875078.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 159301,
@@ -24176,7 +25172,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892753.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892753.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 159317,
@@ -24232,7 +25230,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892753.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892753.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 159369,
@@ -24284,7 +25284,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054853.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054853.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 159418,
@@ -24336,7 +25338,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001428.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001428.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 159442,
@@ -24388,7 +25392,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001428.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001428.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 193691,
@@ -24440,7 +25446,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/4182955.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/4182955.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 237830,
@@ -24479,7 +25487,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7195179.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7195179.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 239649,
@@ -24518,7 +25528,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266372.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266372.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 239664,
@@ -24557,7 +25569,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266372.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266372.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 244565,
@@ -24596,7 +25610,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082300.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082300.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 244573,
@@ -24635,7 +25651,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7287086.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7287086.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 244581,
@@ -24674,7 +25692,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082300.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082300.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 244611,
@@ -24713,7 +25733,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082300.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082300.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 251144,
@@ -24765,7 +25787,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7135731.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7135731.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 251155,
@@ -24817,7 +25841,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259230.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259230.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 251185,
@@ -24869,7 +25895,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252741.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252741.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 251189,
@@ -24925,7 +25953,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7278019.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7278019.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 251222,
@@ -24977,7 +26007,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252741.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252741.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 251228,
@@ -25029,7 +26061,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259230.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259230.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 251235,
@@ -25085,7 +26119,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7278019.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7278019.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 268216,
@@ -25137,7 +26173,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789852.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789852.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 268227,
@@ -25193,7 +26231,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678393.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678393.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 268232,
@@ -25245,7 +26285,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807649.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807649.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 268244,
@@ -25297,7 +26339,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739383.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739383.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 268254,
@@ -25349,7 +26393,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705642.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705642.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 268256,
@@ -25405,7 +26451,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579159.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579159.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 268257,
@@ -25457,7 +26505,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520891.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520891.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 268259,
@@ -25509,7 +26559,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730297.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730297.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 270486,
@@ -25548,7 +26600,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7871825.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7871825.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 270487,
@@ -25587,7 +26641,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7871825.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7871825.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271436,
@@ -25626,7 +26682,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679649.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679649.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271445,
@@ -25665,7 +26723,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515791.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515791.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271453,
@@ -25704,7 +26764,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515791.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515791.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271462,
@@ -25743,7 +26805,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730297.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730297.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271471,
@@ -25782,7 +26846,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739383.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739383.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271480,
@@ -25821,7 +26887,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705642.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705642.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271489,
@@ -25860,7 +26928,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554473.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554473.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271498,
@@ -25899,7 +26969,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789852.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789852.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271507,
@@ -25938,7 +27010,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678393.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678393.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271516,
@@ -25977,7 +27051,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667912.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667912.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271525,
@@ -26016,7 +27092,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579159.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7579159.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271534,
@@ -26055,7 +27133,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679649.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679649.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271543,
@@ -26094,7 +27174,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520891.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520891.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271552,
@@ -26133,7 +27215,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667304.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667304.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271561,
@@ -26172,7 +27256,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807649.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807649.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 272237,
@@ -26208,7 +27294,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）",
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7874485.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7874485.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 272245,
@@ -26244,7 +27332,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7865326.jpg"
+      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7865326.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 272261,
@@ -26280,7 +27370,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://icons.wowdb.com/retail/large/inv_belt_plate_outdooramaniloa_c_01.jpg"
+      "icon": "https://icons.wowdb.com/retail/large/inv_belt_plate_outdooramaniloa_c_01.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 155922,
@@ -26319,7 +27411,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/236963.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/236963.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 155945,
@@ -26358,7 +27452,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/236973.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/236973.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 156168,
@@ -26397,7 +27493,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/236966.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/236966.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 159263,
@@ -26449,7 +27547,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875080.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1875080.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 159300,
@@ -26505,7 +27605,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892755.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/1892755.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 159380,
@@ -26557,7 +27659,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054951.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2054951.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 159409,
@@ -26609,7 +27713,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001432.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001432.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 159425,
@@ -26661,7 +27767,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001432.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/2001432.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 237834,
@@ -26700,7 +27808,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7195194.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7195194.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 239648,
@@ -26739,7 +27849,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266375.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7266375.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 244568,
@@ -26778,7 +27890,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082302.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082302.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 244576,
@@ -26817,7 +27931,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7287089.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7287089.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 244584,
@@ -26856,7 +27972,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082302.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7082302.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 251127,
@@ -26908,7 +28026,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252743.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252743.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 251133,
@@ -26960,7 +28080,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7135733.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7135733.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 251135,
@@ -27016,7 +28138,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232469.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232469.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 251154,
@@ -27068,7 +28192,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252743.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7252743.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 251183,
@@ -27124,7 +28250,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232469.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7232469.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 251200,
@@ -27176,7 +28304,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259232.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7259232.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 268217,
@@ -27228,7 +28358,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554475.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554475.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 268228,
@@ -27280,7 +28412,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807652.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807652.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 268239,
@@ -27332,7 +28466,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739385.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739385.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 268240,
@@ -27388,7 +28524,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/8095063.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/8095063.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 270627,
@@ -27427,7 +28565,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807652.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807652.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271452,
@@ -27466,7 +28606,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515793.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7515793.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271461,
@@ -27505,7 +28647,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730299.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7730299.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271470,
@@ -27544,7 +28688,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739385.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7739385.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     },
     {
       "id": 271479,
@@ -27583,7 +28729,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705644.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7705644.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271488,
@@ -27622,7 +28770,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554475.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7554475.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271497,
@@ -27661,7 +28811,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789854.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7789854.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 271506,
@@ -27700,7 +28852,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678395.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7678395.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271515,
@@ -27739,7 +28893,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487937.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7487937.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271524,
@@ -27778,7 +28934,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/8095063.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/8095063.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271533,
@@ -27817,7 +28975,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679651.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7679651.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 271542,
@@ -27856,7 +29016,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520893.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7520893.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271551,
@@ -27895,7 +29057,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667306.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7667306.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 271560,
@@ -27934,7 +29098,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807652.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7807652.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 272238,
@@ -27970,7 +29136,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）",
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7874487.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7874487.jpg",
+      "armorType": "cloth",
+      "weaponClass": null
     },
     {
       "id": 272246,
@@ -28006,7 +29174,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）",
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7865328.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7865328.jpg",
+      "armorType": "leather",
+      "weaponClass": null
     },
     {
       "id": 273775,
@@ -28058,7 +29228,9 @@ window.WOW_REAL_DATA = {
       "triggerStats": null,
       "weaponType": null,
       "ilvlNote": null,
-      "icon": "https://render.worldofwarcraft.com/us/icons/56/7871827.jpg"
+      "icon": "https://render.worldofwarcraft.com/us/icons/56/7871827.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 272254,
@@ -28094,7 +29266,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7871827.jpg"
+      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7871827.jpg",
+      "armorType": "mail",
+      "weaponClass": null
     },
     {
       "id": 272262,
@@ -28130,7 +29304,9 @@ window.WOW_REAL_DATA = {
       "crafted": false,
       "sockets": 0,
       "ilvlNote": "金多赞迷宫兑换：神话轨道最高装等（334）；属性数值来自 Wowhead",
-      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7876613.jpg"
+      "icon": "https://render.worldofwarcraft.com/eu/icons/56/7876613.jpg",
+      "armorType": "plate",
+      "weaponClass": null
     }
   ],
   "tracks": [

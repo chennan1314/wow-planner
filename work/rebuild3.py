@@ -301,6 +301,9 @@ def main():
     # 完整装备图标映射：MythicDrake/Blizzard + Peavers/Wago/WoWDB 兜底，按 ID 注入
     icon_map = load(os.path.join(INT, "item-icons-final.json")) if os.path.exists(
         os.path.join(INT, "item-icons-final.json")) else {}
+    # 暴雪 DB2 装备分类：[ClassID, SubclassID] → 护甲类型 / 武器类别
+    cls_map = load(os.path.join(INT, "item-class-subclass.json")) if os.path.exists(
+        os.path.join(INT, "item-class-subclass.json")) else {}
     kl_raw = load(os.path.join(INT, "real_data_raw.json"))
     kl_items = parse_kl_items()
     catalyst = parse_catalyst()
@@ -569,6 +572,34 @@ def main():
         icon = icon_map.get(str(x["id"]))
         if icon:
             x["icon"] = icon
+
+    # 注入暴雪 DB2 的装备分类：护甲类型 / 武器类别（职业过滤依赖这两个字段）
+    armor_sub = {1: "cloth", 2: "leather", 3: "mail", 4: "plate"}
+    weapon_sub = {0: "1HAxe", 1: "2HAxe", 2: "Bow", 3: "Gun", 4: "1HMace", 5: "2HMace",
+                  6: "Polearm", 7: "1HSword", 8: "2HSword", 9: "OffhandWeapon", 10: "Staff",
+                  13: "Fist", 15: "Dagger", 16: "Thrown", 18: "Crossbow", 19: "Wand",
+                  21: "Warglaive"}
+    armor_slots = {"head", "shoulder", "chest", "wrist", "hands", "waist", "legs", "feet"}
+    for x in items_out:
+        rec = cls_map.get(str(x["id"]))
+        x["armorType"] = None
+        x["weaponClass"] = None
+        if not rec:
+            continue
+        cid, sub = rec[0], rec[1]
+        slot = x["slot"]
+        if slot in armor_slots:
+            if cid == 4 and sub in armor_sub:
+                x["armorType"] = armor_sub[sub]
+        elif slot == "offHand":
+            if cid == 4 and sub == 6:
+                x["weaponClass"] = "Shield"
+            elif cid == 4 and sub == 0:
+                x["weaponClass"] = "OffhandFrill"
+            elif cid == 2:
+                x["weaponClass"] = weapon_sub.get(sub, "W%d" % sub)
+        elif slot == "mainHand" and cid == 2:
+            x["weaponClass"] = weapon_sub.get(sub, "W%d" % sub)
 
     # 去重（金多赞条目优先：MD 收录的这几件在 MD 里没有来源标注，
     # 需要用金多赞兑换装备的权威信息覆盖）

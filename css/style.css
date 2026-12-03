@@ -948,3 +948,11 @@ a:hover { text-decoration: underline; }
 .side-control label:has(.select-icon-preview) .select-icon-preview { grid-column: 1; grid-row: 2; margin: 6px 0 0 6px; z-index: 1; pointer-events: none; }
 .form-grid label.icon-field { position: relative; }
 .form-icon-preview { width: 26px; height: 26px; object-fit: cover; border-radius: 6px; border: 1px solid var(--border-2); position: absolute; right: 9px; bottom: 7px; pointer-events: none; }
+
+/* 职业限制说明（候选池已按职业护甲/武器过滤） */
+.picker-result-count .class-scope {
+  margin-left: 10px; padding: 2px 9px; border-radius: 999px;
+  font-size: 11px; color: #9fc7ff;
+  background: rgba(74,158,255,.12); border: 1px solid rgba(74,158,255,.35);
+  cursor: help;
+}

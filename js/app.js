@@ -338,13 +338,70 @@ function planStats(slots) {
   };
 }
 
-// 候选池：按专精过滤（specIds 为 null 的装备视为全专精可用）
-function poolForSpec(specId) {
-  var sid = specId ? String(specId) : null;
-  return D.items.filter(function (it) {
-    if (!sid || !it.specIds || !it.specIds.length) return true;
-    return it.specIds.indexOf(sid) >= 0;
+// —— 职业 → 可穿护甲类型（暴雪规则，固定不变）——
+var CLASS_ARMOR = {
+  1: 'plate', 2: 'plate', 3: 'mail', 4: 'leather', 5: 'cloth', 6: 'plate',
+  7: 'mail', 8: 'cloth', 9: 'cloth', 10: 'leather', 11: 'leather', 12: 'mail', 13: 'leather'
+};
+var ARMOR_LABEL = { cloth: '布甲', leather: '皮甲', mail: '锁甲', plate: '板甲' };
+// —— 职业 → 可装备的武器/副手类别（weaponClass 取值与 real_data 一致）——
+var CLASS_WEAPONS = {
+  1:  ['1HAxe', '2HAxe', '1HMace', '2HMace', '1HSword', '2HSword', 'Polearm', 'Dagger', 'Fist', 'Shield'],
+  2:  ['1HAxe', '2HAxe', '1HMace', '2HMace', '1HSword', '2HSword', 'Polearm', 'Shield'],
+  3:  ['1HAxe', '2HAxe', '1HSword', '2HSword', 'Polearm', 'Staff', 'Bow', 'Gun', 'Crossbow', 'Fist'],
+  4:  ['1HAxe', '1HMace', '1HSword', 'Dagger', 'Fist'],
+  5:  ['1HMace', 'Staff', 'Dagger', 'Wand'],
+  6:  ['1HAxe', '2HAxe', '1HMace', '2HMace', '1HSword', '2HSword', 'Polearm'],
+  7:  ['1HAxe', '2HAxe', '1HMace', '2HMace', 'Staff', 'Dagger', 'Fist', 'Shield'],
+  8:  ['1HSword', 'Staff', 'Dagger', 'Wand'],
+  9:  ['1HSword', 'Staff', 'Dagger', 'Wand'],
+  10: ['1HMace', '2HMace', 'Polearm', 'Staff', 'Dagger', 'Fist'],
+  11: ['1HAxe', '1HMace', '1HSword', 'Polearm', 'Staff', 'Dagger', 'Fist'],
+  12: ['1HMace', '1HSword', 'Staff', 'Dagger', 'Wand'],
+  13: ['1HAxe', '1HSword', 'Fist', 'Warglaive']
+};
+// 可持有「副手物品」的职业（法系/治疗向）
+var OFFHAND_FRILL_CLASSES = [2, 5, 7, 8, 9, 10, 12];
+// 通用部位：所有职业通用，不受护甲/武器类型限制
+var UNIVERSAL_SLOTS = ['neck', 'back', 'finger', 'trinket'];
+
+// 专精 ID → 职业 ID（specMap 形如「萨满·元素」）
+function classIdForSpec(specId) {
+  if (!specId) return '';
+  var name = D.specMap[String(specId)];
+  if (!name) return '';
+  var cls = name.split('·')[0];
+  var found = '';
+  Object.keys(D.classMap).forEach(function (k) {
+    var n = D.classMap[k];
+    var nn = n.replace(/(祭司|德鲁伊|法师|术士|武僧|恶魔猎手|死亡骑士|圣骑士|唤魔师)$/, '');
+    if (n === cls || nn === cls) found = k;
   });
+  return found;
+}
+function classArmorLabel(classId) {
+  var t = CLASS_ARMOR[classId];
+  return t ? ARMOR_LABEL[t] : '';
+}
+// 该职业能否装备这件
+function classAllowsItem(classId, it) {
+  if (!classId) return true;
+  if (UNIVERSAL_SLOTS.indexOf(it.slot) >= 0) return true;
+  if (it.armorType) return it.armorType === CLASS_ARMOR[classId];
+  if (it.weaponClass) {
+    if (it.weaponClass === 'OffhandFrill') return OFFHAND_FRILL_CLASSES.indexOf(Number(classId)) >= 0;
+    var list = CLASS_WEAPONS[classId] || [];
+    return list.indexOf(it.weaponClass) >= 0;
+  }
+  return true;
+}
+
+// 候选池：按职业过滤护甲类型与武器熟练度
+// 说明：历史 specIds 字段存在错配（布甲被标猎人等），已停用，改用暴雪 DB2 的护甲/武器分类
+function poolForSpec(specId) {
+  var cid = classIdForSpec(specId);
+  if (!cid) return D.items.slice();
+  return D.items.filter(function (it) { return classAllowsItem(cid, it); });
 }
 // 参考上限：同专精候选池中，每个槽位类的最高主属性 / 最高加权副属性
 function computeRefs(specId) {
@@ -1976,6 +2033,15 @@ function renderItemList() {
   var countEl = $('pickerCount');
   clear(countEl);
   countEl.appendChild(el('span', '', '命中 ' + items.length + ' 件 · 已启用 ' + enabledCount + ' 个条件'));
+  // 职业限制说明：让用户知道候选池已按职业护甲/武器过滤
+  var pid = p ? p.specId : '';
+  var cid = classIdForSpec(pid);
+  if (cid) {
+    var cname = D.classMap[cid] || '';
+    var arm = classArmorLabel(cid);
+    countEl.appendChild(el('span', 'class-scope', cname + (arm ? ' · 仅' + arm : '') + ' 与可用武器'));
+    countEl.lastChild.title = '候选池已按职业可穿护甲类型与武器熟练度过滤；项链/背部/戒指/饰品所有职业通用';
+  }
   if (items.length > 0 && items.length < 5) {
     countEl.appendChild(el('span', 'result-low', '结果较少，可尝试放宽条件'));
   }
@@ -3000,6 +3066,8 @@ window.WOWPlanner = {
     currentId: function () { return currentId; },
     saveCurrent: saveCurrent, switchPlan: switchPlan, switchView: switchView,
     createPlanFlow: createPlanFlow, computeStats: planStats, computeScore: computeScore,
+    poolForSpec: poolForSpec, classIdForSpec: classIdForSpec, classAllowsItem: classAllowsItem,
+    CLASS_ARMOR: CLASS_ARMOR, CLASS_WEAPONS: CLASS_WEAPONS,
     getItem: getItem, filters: filters, renderAll: renderAll,
     equipItem: equipItem, unequipSlot: unequipSlot,
     exportPlan: exportPlan, sharePlan: sharePlan, importPlan: importPlan,

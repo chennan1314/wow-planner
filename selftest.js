@@ -328,7 +328,11 @@ function wait(ms) { return new Promise((r) => setTimeout(r, ms)); }
   // 重新打开头部候选面板，确保 activeSlot 生效
   document.querySelector('[data-slot="head_0"]').click();
   // 候选池当前为头部槽位，用头部装备名搜索
-  const headSample = D.items.find((it) => it.slot === 'head');
+  // 注意：候选池已按职业护甲类型过滤，取样必须来自当前可见列表，不能直接取全库第一条
+  const poolRow = document.querySelector('#itemList [data-item-id]');
+  const headSample = poolRow
+    ? D.items.find((it) => String(it.id) === poolRow.dataset.itemId)
+    : D.items.find((it) => it.slot === 'head');
   const searchInput = document.getElementById('itemSearch');
   searchInput.value = headSample.name;
   searchInput.dispatchEvent(new window.Event('input', { bubbles: true }));
