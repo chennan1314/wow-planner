@@ -2035,13 +2035,19 @@ function renderItemList() {
     if (it.sockets > 0) meta.appendChild(el('span', 'badge', '宝石 ' + it.sockets));
     if (it.crafted) meta.appendChild(el('span', 'badge craft', '可制造'));
     if (it.set) meta.appendChild(el('span', 'badge set', it.set));
-    if (it.ilvlNote) meta.appendChild(el('span', 'badge miss', '数值未公开'));
+    if (it.ilvlNote && !hasRealStats(it)) meta.appendChild(el('span', 'badge miss', '数值未公开'));
     if (it.sourceDetail) meta.appendChild(el('span', 'badge', esc(it.sourceDetail)));
     content.appendChild(meta);
 
     row.appendChild(content);
     list.appendChild(row);
   });
+}
+// 是否具有可用于展示的真实属性数值（避免属性齐全却打「数值未公开」）
+function hasRealStats(it) {
+  var s = (it && it.stats) || {};
+  if ((s.primary || 0) > 0 || (s.stamina || 0) > 0) return true;
+  return SUB_STATS.some(function (k) { return (s[k] || 0) > 0; });
 }
 function statPill(label, val, cls) {
   var p = el('span', 'stat-pill ' + cls);
@@ -2949,7 +2955,7 @@ function showSourceModal(sourceId) {
     var meta = el('div', 'item-row-meta');
     if (it.set) meta.appendChild(el('span', 'badge set', it.set));
     if (it.sockets > 0) meta.appendChild(el('span', 'badge', '宝石 ' + it.sockets));
-    if (it.ilvlNote) meta.appendChild(el('span', 'badge miss', '数值未公开'));
+    if (it.ilvlNote && !hasRealStats(it)) meta.appendChild(el('span', 'badge miss', '数值未公开'));
     row.appendChild(meta);
     body.appendChild(row);
   });
