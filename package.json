@@ -1,0 +1,19 @@
+{
+  "name": "wow-planner",
+  "version": "1.0.0",
+  "description": "A static, explainable World of Warcraft Midnight Season 2 gear planner.",
+  "main": "real_data.js",
+  "scripts": {
+    "test": "node selftest.js"
+  },
+  "keywords": ["world-of-warcraft", "wow", "gear-planner", "midnight", "static-site"],
+  "author": "wow-planner contributors",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright-core": "^1.65.1"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.3"
+  }
+}

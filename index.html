@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>魔兽世界 12.1.5 第二赛季 · 配装工作台</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230d1117%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2716%27 text-anchor=%27middle%27 fill=%27%2338bdf8%27%3E%E2%9A%94%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css?v=20261203a">
+</head>
+<body>
+<div class="app">
+
+  <!-- ============ 顶部导航 ============ -->
+  <header class="topbar">
+    <div class="brand">
+      <h1>魔兽世界 12.1.5 第二赛季 · 配装工作台</h1>
+      <span class="data-badge" id="dataBadge">真实数据 · 12.1.5</span>
+    </div>
+
+    <!-- 方案切换器（M1） -->
+    <div class="plan-switcher" id="planSwitcher">
+      <span class="ps-label">方案</span>
+      <select id="planSelect" title="切换已保存方案"></select>
+      <span class="dirty-dot" id="dirtyDot" title="当前方案有未保存改动"></span>
+      <button class="small ps-new" id="btnNewPlan" title="新建方案">＋ 新建</button>
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="topbar-actions">
+      <button class="small" id="btnSave" title="保存当前方案">保存</button>
+      <button class="small" id="btnCopyShare">复制分享链接</button>
+      <button class="small" id="btnExport">导出 JSON</button>
+    </div>
+  </header>
+
+  <!-- ============ 视图切换 ============ -->
+  <div class="nav-tabs">
+    <button class="nav-tab active" data-view="workbench">配装工作台</button>
+    <button class="nav-tab" data-view="plans">方案管理</button>
+    <button class="nav-tab" data-view="compare">方案对比</button>
+    <button class="nav-tab" data-view="data">数据说明</button>
+  </div>
+
+  <!-- ===========================================================
+       视图 1：配装工作台
+       =========================================================== -->
+  <section id="view-workbench">
+    <!-- L1 结论：方案摘要条 -->
+    <div class="summary-strip" id="summaryStrip"></div>
+
+    <!-- 空状态引导（无方案或未装备任何装备时显示） -->
+    <div class="onboard" id="onboardBar" style="display:none">
+      <div class="ob-steps">
+        <span class="ob-step"><span class="ob-num">1</span>选择职业 / 专精</span>
+        <span class="ob-arrow">→</span>
+        <span class="ob-step"><span class="ob-num">2</span>点击左侧槽位选装备</span>
+        <span class="ob-arrow">→</span>
+        <span class="ob-step"><span class="ob-num">3</span>看评分与短板，补强到满级</span>
+      </div>
+      <button class="small ob-cta" id="onboardCta">＋ 新建方案</button>
+    </div>
+
+    <div class="workbench">
+      <!-- 左侧常驻操作区 -->
+      <aside class="sidebar">
+        <!-- 定目标 -->
+        <div class="panel side-group">
+          <div class="sg-title">定目标</div>
+          <div class="side-control">
+            <label><span>职业</span>
+              <select id="classSel"></select>
+            </label>
+            <label><span>专精 / 职责</span>
+              <select id="specSel"></select>
+            </label>
+            <label><span>目标装等档位</span>
+              <select id="targetTrackSel"></select>
+            </label>
+          </div>
+        </div>
+
+        <!-- 升级轨道（M5，仅展示方案装等分布，不做候选过滤联动） -->
+        <div class="panel side-group">
+          <div class="sg-title">升级轨道</div>
+          <div class="track-viz" id="sideTrackViz"></div>
+          <p class="track-legend">方案装等分布：已在轨道上高亮所选装备档位。轨道仅作展示，不参与候选过滤。</p>
+        </div>
+      </aside>
+
+      <!-- 主画布 -->
+      <div class="main">
+        <!-- ② 槽位配装网格（M3） -->
+        <div class="panel">
+          <h2>装备槽位 <span class="count-chip" id="slotFilled">0/16</span></h2>
+          <div class="slot-grid" id="slotGrid"></div>
+
+          <!-- 候选装备选择器（M3/M4/M2）——筛选面板按决策顺序分三区 -->
+          <div class="picker hidden" id="itemPicker">
+            <div class="picker-head">
+              <h3 id="pickerTitle">选择装备</h3>
+              <button class="small" id="pickerClose" title="关闭选择器">✕ 关闭</button>
+            </div>
+
+            <!-- 筛选区（固定不滚动） -->
+            <div class="picker-filters">
+            <!-- ① 搜索行（常驻） -->
+            <div class="filter-area" id="filterSearchRow">
+              <input type="search" id="itemSearch" placeholder="搜索装备名 / 来源 / 套装…">
+              <button class="small" id="btnExpandFilters">筛选 ▾</button>
+              <button class="small" id="btnClearFilters">清空</button>
+            </div>
+
+            <!-- ② 属性行（默认展开，最高频） -->
+            <div class="filter-area" id="filterStatRow">
+              <div class="filter-group-title">
+                副属性
+                <span class="filter-hint">按装备实际属性数值筛选</span>
+              </div>
+              <div class="stat-toggles" id="statToggles"></div>
+              <div class="filter-combo-mode">
+                <span class="help-text">模式</span>
+                <label class="radio"><input type="radio" name="comboMode" value="any" checked><span>任一命中</span></label>
+                <label class="radio"><input type="radio" name="comboMode" value="all"><span>同时具备</span></label>
+              </div>
+            </div>
+
+            <!-- ③ 来源行（默认展开） -->
+            <div class="filter-area" id="filterSourceRow">
+              <div class="filter-group-title">
+                来源
+                <span class="filter-actions">
+                  <a href="javascript:void(0)" id="linkAllSources">全选</a>
+                  <a href="javascript:void(0)" id="linkClearSources">清空来源</a>
+                </span>
+              </div>
+              <div class="source-tags" id="sourceFilters"></div>
+            </div>
+
+            <!-- ④ 更多筛选（默认折叠） -->
+            <div class="filter-area more-area" id="filterMoreArea">
+              <div class="filter-group-title">更多筛选</div>
+              <div class="filter-grid2">
+                <label class="help-text">套装
+                  <select id="setFilterSel"></select>
+                </label>
+                <label class="help-text">槽位
+                  <select id="itemSlotSel" title="切换槽位"></select>
+                </label>
+                <label class="help-text">武器类型（仅主手）
+                  <select id="itemWeaponTypeSel">
+                    <option value="">全部武器类型</option>
+                    <option value="dagger">匕首</option>
+                    <option value="oneHand">单手</option>
+                    <option value="twoHand">双手</option>
+                  </select>
+                </label>
+                <label class="help-text">预设
+                  <select id="presetSel"><option value="">暂无预设</option></select>
+                </label>
+              </div>
+              <label class="switch-row">
+                <input type="checkbox" id="itemSocketOnly">
+                <span>仅含宝石槽</span>
+              </label>
+              <div class="preset-actions">
+                <button class="small" id="btnSavePreset">存为预设</button>
+                <button class="small" id="btnManagePresets">管理预设</button>
+              </div>
+            </div>
+
+            </div><!-- /.picker-filters -->
+
+            <!-- ⑤ 结果区 -->
+            <div class="filter-area" id="filterResultRow">
+              <div class="result-bar">
+                <div class="picker-result-count" id="pickerCount"></div>
+                <div class="sort-controls">
+                  <span class="help-text">排序</span>
+                  <select id="itemSortSel">
+                    <option value="ilvl">装等 ↓</option>
+                    <option value="stat">副属性</option>
+                    <option value="name">名称</option>
+                  </select>
+                </div>
+              </div>
+              <div class="filter-active" id="filterChips"></div>
+              <div class="empty-state" id="filterEmpty" style="display:none"></div>
+              <div class="item-list" id="itemList"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ③ 属性总览 + 评分 + 短板（M8/M11） -->
+        <div class="grid2">
+          <div class="panel">
+            <h2>属性总览</h2>
+            <div id="attrPanel" class="attr-list"></div>
+            <div id="triggerPanel" style="margin-top:10px"></div>
+          </div>
+          <div class="panel">
+            <h2>配装评分 <span class="count-chip">可解释 · 口径公开</span></h2>
+            <div class="score-total">
+              <span class="num" id="planScore">0</span>
+              <span class="meta">/ 100<span id="scoreDelta" class="score-delta"></span></span>
+            </div>
+            <table class="dim-table" id="scoreDims"></table>
+            <p class="note">评分口径：按专精职责对主属性与四项副属性加权，再归一化至 100 分。基于当前数据与权重的通用估算，<b>不等同于游戏内实际 DPS/强度</b>，精确数值请用 Raidbots 模拟。</p>
+
+            <h3>短板诊断与建议</h3>
+            <div class="diagnosis" id="diagnosis"></div>
+          </div>
+        </div>
+
+        <!-- ④ 套装状态（M6）——默认折叠 -->
+        <details class="panel collapse">
+          <summary>
+            <span class="collapse-title">套装状态</span>
+            <span class="count-chip" id="setSummary">0/16 激活</span>
+            <span class="collapse-hint">2 / 4 件套实时计算</span>
+          </summary>
+          <div class="set-list" id="setPanel"></div>
+        </details>
+
+        <!-- ⑤ 宝石 / 附魔 / 制造业（M7）——默认折叠 -->
+        <details class="panel collapse">
+          <summary>
+            <span class="collapse-title">宝石 / 附魔 / 制造业</span>
+            <span class="count-chip" id="gemSummary">附魔 0/14 覆盖</span>
+          </summary>
+          <div class="grid3">
+            <div>
+              <h3>宝石</h3>
+              <div id="gemPanel" class="socket-summary"></div>
+              <p class="note">宝石槽数量由已装备装备的 sockets 字段决定；同一件装备可镶嵌多颗宝石。</p>
+            </div>
+            <div>
+              <h3>附魔槽位（14 个）</h3>
+              <div class="ench-grid" id="enchantPanel"></div>
+            </div>
+            <div>
+              <h3>制造业</h3>
+              <div id="craftPanel"></div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================================================
+       视图 2：方案管理
+       =========================================================== -->
+  <section id="view-plans" class="hidden">
+    <div class="panel">
+      <h2>方案管理 <span class="count-chip" id="planCountLabel"></span></h2>
+      <div class="note" style="margin-top:-6px;margin-bottom:12px" id="planCapacityNote"></div>
+      <div class="plan-grid" id="planGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===========================================================
+       视图 3：方案对比
+       =========================================================== -->
+  <section id="view-compare" class="hidden">
+    <div class="panel">
+      <h2>方案对比 <span class="count-chip">逐项差异自动高亮</span></h2>
+      <div class="compare-controls">
+        <label class="help-text">方案 A
+          <select id="cmpSelectA"></select>
+        </label>
+        <button class="small" id="btnSwapCmp">交换</button>
+        <label class="help-text">方案 B
+          <select id="cmpSelectB"></select>
+        </label>
+        <button class="small primary" id="btnRefreshCmp">刷新对比</button>
+      </div>
+
+      <div id="compareBody"></div>
+
+      <div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap">
+        <button class="small" id="btnNewFromA">以 A 为基础新建方案</button>
+        <button class="small" id="btnNewFromB">以 B 为基础新建方案</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================================================
+       视图 4：数据说明
+       =========================================================== -->
+  <section id="view-data" class="hidden">
+    <div class="panel">
+      <h2>数据概览与口径</h2>
+      <ul class="info-list" id="dataOverview"></ul>
+      <p class="note" id="dataNote"></p>
+    </div>
+
+    <div class="panel">
+      <h2>来源分工</h2>
+      <ul class="info-list" id="sourceSplit"></ul>
+    </div>
+
+    <div class="panel">
+      <h2>数据边界（未公开 / 未编造）</h2>
+      <div class="diagnosis" id="dataBounds"></div>
+    </div>
+
+    <div class="panel">
+      <h2>来源清单与装备数</h2>
+      <div class="source-cards" id="sourceCards"></div>
+      <p class="note">点击来源卡片可展开查看该来源下的装备列表（名称 / 装等 / 来源链接）。</p>
+    </div>
+
+    <div class="panel">
+      <h2>团本 Boss 清单</h2>
+      <div class="scroll" id="raidList" style="max-height:300px;overflow-y:auto"></div>
+    </div>
+
+    <div class="panel">
+      <h2>大秘境清单</h2>
+      <div class="scroll" id="dungeonList" style="max-height:240px;overflow-y:auto"></div>
+    </div>
+
+    <div class="panel">
+      <h2>附魔清单</h2>
+      <div class="scroll" id="enchantList" style="max-height:240px;overflow-y:auto"></div>
+    </div>
+  </section>
+
+  <!-- 底部状态条：口径常驻 -->
+  <div class="statusbar" id="statusbar"></div>
+</div>
+
+<!-- ============ 全局浮层：装备详情弹层（M2） ============ -->
+<div class="modal-overlay" id="itemModal">
+  <div class="modal" role="dialog" aria-modal="true">
+    <div class="modal-head">
+      <div>
+        <div class="mh-title" id="modalTitle">—</div>
+        <div class="mh-sub" id="modalSub"></div>
+      </div>
+      <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<!-- 通用确认弹窗 -->
+<div class="modal-overlay" id="confirmModal">
+  <div class="modal confirm-box" role="dialog" aria-modal="true">
+    <div class="cb-body">
+      <div class="cb-title" id="confirmTitle">确认</div>
+      <div class="cb-text" id="confirmText"></div>
+    </div>
+    <div class="cb-actions">
+      <button class="small" id="confirmCancel">取消</button>
+      <button class="small danger" id="confirmOk">确认</button>
+    </div>
+  </div>
+</div>
+
+<!-- 新建 / 重命名方案弹窗 -->
+<div class="modal-overlay" id="formModal">
+  <div class="modal" role="dialog" aria-modal="true" style="max-width:440px">
+    <div class="modal-head">
+      <div class="mh-title" id="formTitle">新建方案</div>
+      <button class="modal-close" id="formClose" aria-label="关闭">×</button>
+    </div>
+    <div class="modal-body">
+      <div class="form-grid" id="formGrid"></div>
+    </div>
+    <div class="cb-actions">
+      <button class="small" id="formCancel">取消</button>
+      <button class="small primary" id="formOk">确定</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toastWrap"></div>
+
+<script src="real_data.js?v=20261203a"></script>
+<script src="js/app.js?v=20261203a"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+{
+  "summary": {
+    "total": 12,
+    "passed": 12,
+    "failed": 0
+  },
+  "results": [
+    {
+      "id": "P2-6-0",
+      "name": "存在完整套装样本",
+      "pass": true,
+      "evidence": "翡翠督军统御"
+    },
+    {
+      "id": "S1-pre",
+      "name": "前置：2 件套已激活",
+      "pass": true,
+      "evidence": "已穿 2 件"
+    },
+    {
+      "id": "S1-1",
+      "name": "卸下触发套装失效 toast",
+      "pass": true,
+      "evidence": "toast=已卸下该槽位装备 套装失效变化：「翡翠督军统御」2 件套失效"
+    },
+    {
+      "id": "S1-2",
+      "name": "toast 明确报告该套装 2 件套失效",
+      "pass": true,
+      "evidence": "toast=已卸下该槽位装备 套装失效变化：「翡翠督军统御」2 件套失效"
+    },
+    {
+      "id": "S1-3",
+      "name": "toast 保留\"已卸下\"主提示",
+      "pass": true,
+      "evidence": "toast=已卸下该槽位装备 套装失效变化：「翡翠督军统御」2 件套失效"
+    },
+    {
+      "id": "S2-1",
+      "name": "仅显示\"已卸下\"，无失效提示",
+      "pass": true,
+      "evidence": "toast=已卸下该槽位装备"
+    },
+    {
+      "id": "S3-pre",
+      "name": "前置：4 件套已激活",
+      "pass": true,
+      "evidence": "已穿 4 件"
+    },
+    {
+      "id": "S3-1",
+      "name": "卸下触发 4 件套失效 toast",
+      "pass": true,
+      "evidence": "toast=已卸下该槽位装备 套装失效变化：「翡翠督军统御」4 件套失效"
+    },
+    {
+      "id": "S3-2",
+      "name": "toast 明确报告该套装名称",
+      "pass": true,
+      "evidence": "toast=已卸下该槽位装备 套装失效变化：「翡翠督军统御」4 件套失效"
+    },
+    {
+      "id": "S3-3",
+      "name": "3→2 件（4 件套仍失效但 2 件套仍激活）不重复报 4 件套失效",
+      "pass": true,
+      "evidence": "toast=已卸下该槽位装备"
+    },
+    {
+      "id": "Z1",
+      "name": "P2-6 回归无 JS 异常",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "Z2",
+      "name": "P2-6 回归无 console.error",
+      "pass": true,
+      "evidence": ""
+    }
+  ],
+  "issues": [],
+  "errors": [],
+  "consoleErrors": []
+}

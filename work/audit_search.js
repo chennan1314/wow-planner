@@ -1,0 +1,30 @@
+const fs=require('fs'),path=require('path');
+const {JSDOM,VirtualConsole}=require('jsdom');
+const dir=path.join(__dirname,'..');
+let html=fs.readFileSync(path.join(dir,'index.html'),'utf8');
+const rd=fs.readFileSync(path.join(dir,'real_data.js'),'utf8');
+html=html.replace('<script src="real_data.js"></script>','<script>'+rd+'</script>');
+const errors=[];
+const vc=new VirtualConsole();
+vc.on('jsdomError',e=>errors.push(e.message));
+const dom=new JSDOM(html,{url:'http://localhost/index.html',runScripts:'dangerously',pretendToBeVisual:true,virtualConsole:vc});
+const w=dom.window,d=w.document;
+function setVal(el,v){el.value=v;el.dispatchEvent(new w.Event('change',{bubbles:true}));}
+const out={};
+setVal(d.getElementById('classSel'),'8');
+// open slot 0
+d.querySelectorAll('.slot-card')[0].dispatchEvent(new w.Event('click',{bubbles:true}));
+out.afterOpenRows=d.querySelectorAll('#itemList .item-row').length;
+const s=d.getElementById('itemSearch');
+s.value='翡翠'; s.dispatchEvent(new w.Event('input',{bubbles:true}));
+out.afterSearch翡翠Rows=d.querySelectorAll('#itemList .item-row').length;
+out.listTextAfterSearch=d.getElementById('itemList').textContent.slice(0,60);
+out.errorsOnSearch=errors.slice();
+s.value=''; s.dispatchEvent(new w.Event('input',{bubbles:true}));
+const sf=d.getElementById('itemSrcFilter');
+sf.value='labyrinth'; sf.dispatchEvent(new w.Event('change',{bubbles:true}));
+out.afterLabyrinthFilterRows=d.querySelectorAll('#itemList .item-row').length;
+out.listTextAfterLabyrinth=d.getElementById('itemList').textContent.slice(0,200);
+out.errorsOnFilter=errors.slice();
+console.log(JSON.stringify(out,null,2));
+dom.window.close();

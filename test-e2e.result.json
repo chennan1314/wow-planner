@@ -1,0 +1,1003 @@
+{
+  "summary": {
+    "total": 163,
+    "passed": 161,
+    "failed": 2
+  },
+  "results": [
+    {
+      "id": "A1",
+      "name": "real_data.js 加载（WOW_REAL_DATA）",
+      "pass": true,
+      "evidence": "items=588"
+    },
+    {
+      "id": "A2",
+      "name": "app.js 初始化（WOWPlanner 钩子）",
+      "pass": true,
+      "evidence": "ok"
+    },
+    {
+      "id": "A3",
+      "name": "加载期无 JS 异常",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "A4",
+      "name": "加载期无 console.error",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "A5-view-workbench",
+      "name": "视图容器存在 #view-workbench",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "A5-view-plans",
+      "name": "视图容器存在 #view-plans",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "A5-view-compare",
+      "name": "视图容器存在 #view-compare",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "A5-view-data",
+      "name": "视图容器存在 #view-data",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "A6",
+      "name": "4 个导航 tab 存在",
+      "pass": true,
+      "evidence": "tab=4"
+    },
+    {
+      "id": "A7",
+      "name": "默认进入配装工作台（workbench 可见）",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "A8",
+      "name": "装备详情浮层 #itemModal 存在",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "A9",
+      "name": "确认弹窗 #confirmModal 存在",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "A10",
+      "name": "新建/重命名表单弹窗 #formModal 存在",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "A11",
+      "name": "顶部方案切换器 #planSelect 存在",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "A12",
+      "name": "关键渲染容器齐全（28 个）",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "A13",
+      "name": "槽位网格渲染 16 个槽位卡片",
+      "pass": true,
+      "evidence": "实际=16"
+    },
+    {
+      "id": "A14",
+      "name": "槽位卡片含未装备占位（空态）",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "A15",
+      "name": "来源筛选渲染 5 个来源芯片",
+      "pass": true,
+      "evidence": "芯片=5"
+    },
+    {
+      "id": "A16",
+      "name": "来源芯片显示装备数量",
+      "pass": true,
+      "evidence": "团本 · 110 件大秘境 · 222 件兑换（化生台） · 65 件金多赞迷宫 · 38 件世界掉落 · 153 件"
+    },
+    {
+      "id": "A17",
+      "name": "升级轨道渲染 4 条",
+      "pass": true,
+      "evidence": "轨道=4"
+    },
+    {
+      "id": "A18",
+      "name": "套装筛选下拉含全部套装选项",
+      "pass": true,
+      "evidence": "选项=17"
+    },
+    {
+      "id": "A19",
+      "name": "评分维度表渲染 5 个维度",
+      "pass": true,
+      "evidence": "行=6"
+    },
+    {
+      "id": "A20",
+      "name": "评分口径声明可见",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "A21",
+      "name": "页脚口径常驻 334",
+      "pass": true,
+      "evidence": "当前方案：我的配装评分 0已装备 0/16数据更新 2026-11-21版本 12.1.5 · 第二赛季装等口径 334（神话轨道最高）"
+    },
+    {
+      "id": "A22",
+      "name": "方案容量上限在 UI 标注",
+      "pass": true,
+      "evidence": "本地存储（localStorage）持久化，最多可保存 60 个方案，刷新与关闭浏览器后不丢失。"
+    },
+    {
+      "id": "B1",
+      "name": "装备总数为 588",
+      "pass": true,
+      "evidence": "实际=588"
+    },
+    {
+      "id": "B2",
+      "name": "全部装备装等 = 334（口径统一）",
+      "pass": true,
+      "evidence": "非334=0"
+    },
+    {
+      "id": "B3",
+      "name": "来源分布 5 类且数量与 counts.bySource 一致",
+      "pass": true,
+      "evidence": "{\"raid\":110,\"world\":153,\"mplus\":222,\"labyrinth\":38,\"catalyst\":65}"
+    },
+    {
+      "id": "B4",
+      "name": "升级轨道 4 条且神话最高 334",
+      "pass": true,
+      "evidence": "[\"老兵\",\"勇士\",\"英雄\",\"神话\"]"
+    },
+    {
+      "id": "B5",
+      "name": "套装 16 个",
+      "pass": true,
+      "evidence": "实际=16"
+    },
+    {
+      "id": "B6",
+      "name": "附魔 110 条",
+      "pass": true,
+      "evidence": "实际=110"
+    },
+    {
+      "id": "B7",
+      "name": "单件字段完整（名称/槽位/来源/品质/属性/双来源链接）",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "B8",
+      "name": "来源链接均为 http(s) 且 588 条齐全",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "B9",
+      "name": "金多赞装备均有数据备注（未编造声明）",
+      "pass": true,
+      "evidence": "38 件"
+    },
+    {
+      "id": "C1",
+      "name": "默认创建 1 个方案",
+      "pass": true,
+      "evidence": "方案数=1"
+    },
+    {
+      "id": "C2",
+      "name": "方案含 16 个槽位键",
+      "pass": true,
+      "evidence": "槽位键=16"
+    },
+    {
+      "id": "C3",
+      "name": "保存写入 localStorage",
+      "pass": true,
+      "evidence": "存储=1"
+    },
+    {
+      "id": "C4",
+      "name": "方案容量上限 >= 30 且 UI 标注",
+      "pass": true,
+      "evidence": "容量=60"
+    },
+    {
+      "id": "C5",
+      "name": "reloadPlans 后方案与名称保留",
+      "pass": true,
+      "evidence": "持久化验证方案"
+    },
+    {
+      "id": "C6",
+      "name": "新建方案弹窗打开",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "C7",
+      "name": "新建弹窗含职业必选项",
+      "pass": true,
+      "evidence": "选项=14"
+    },
+    {
+      "id": "C8",
+      "name": "未选职业时点确定给出错误提示且不创建",
+      "pass": true,
+      "evidence": "方案数未变"
+    },
+    {
+      "id": "C9",
+      "name": "选职业后进入第二步专精选择",
+      "pass": true,
+      "evidence": "专精选项=4"
+    },
+    {
+      "id": "C10",
+      "name": "专精选项按职业过滤（战士专精）",
+      "pass": true,
+      "evidence": "请选择专精/战士·武器/战士·狂暴/战士·防护"
+    },
+    {
+      "id": "C11",
+      "name": "两步表单成功新建方案",
+      "pass": true,
+      "evidence": "武器战毕业,持久化验证方案"
+    },
+    {
+      "id": "C12",
+      "name": "重命名方案生效",
+      "pass": true,
+      "evidence": "武器战毕业v2"
+    },
+    {
+      "id": "C13",
+      "name": "复制方案派生变体",
+      "pass": true,
+      "evidence": "方案数=3"
+    },
+    {
+      "id": "C14",
+      "name": "复制后副本槽位与原方案一致",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "C15fav",
+      "name": "M1 方案卡片提供收藏操作",
+      "pass": false,
+      "evidence": "方案卡片操作：武器战毕业v2（副本） */切换到此方案/复制/对比/分享/删除/武器战毕业v2 */打开/持久化验证方案"
+    },
+    {
+      "id": "C15",
+      "name": "删除弹出二次确认",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "C16",
+      "name": "删除确认展示方案摘要（专精/装等/评分）",
+      "pass": true,
+      "evidence": "即将删除方案「武器战毕业v2」。 专精：战士·武器 平均装等：— 评分：0 此操作不可撤销。"
+    },
+    {
+      "id": "C17",
+      "name": "取消删除不生效",
+      "pass": true,
+      "evidence": "方案数=3"
+    },
+    {
+      "id": "C18",
+      "name": "确认后删除方案",
+      "pass": true,
+      "evidence": "方案数=2"
+    },
+    {
+      "id": "C19",
+      "name": "切换方案前自动保存未保存改动",
+      "pass": true,
+      "evidence": "dirty=false"
+    },
+    {
+      "id": "D1",
+      "name": "点击槽位打开候选选择面板",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "D2",
+      "name": "候选面板显示命中数量",
+      "pass": true,
+      "evidence": "命中 34 件装备（来源/槽位/品质/属性筛选已应用）"
+    },
+    {
+      "id": "D3",
+      "name": "候选列表含目标装备行",
+      "pass": true,
+      "evidence": "第一帝国头饰"
+    },
+    {
+      "id": "D4",
+      "name": "点击候选即装配到槽位",
+      "pass": true,
+      "evidence": "slots.head_0=159236"
+    },
+    {
+      "id": "D5",
+      "name": "装配后槽位卡片显示装备名",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "D6",
+      "name": "装配后属性总览更新",
+      "pass": true,
+      "evidence": "count=1"
+    },
+    {
+      "id": "D7",
+      "name": "一键卸下槽位装备",
+      "pass": true,
+      "evidence": "slots.head_0=null"
+    },
+    {
+      "id": "D8",
+      "name": "卸下后属性总览即时归零",
+      "pass": true,
+      "evidence": "count=0"
+    },
+    {
+      "id": "D9",
+      "name": "同槽位替换装备",
+      "pass": true,
+      "evidence": "slots.head_0=159318"
+    },
+    {
+      "id": "D10",
+      "name": "16 个槽位全部可装配",
+      "pass": true,
+      "evidence": "已装=16"
+    },
+    {
+      "id": "D11",
+      "name": "槽位填充计数显示 16/16",
+      "pass": true,
+      "evidence": "16/16"
+    },
+    {
+      "id": "D12",
+      "name": "装配冲突/套装提示区域存在（套装面板）",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "E1",
+      "name": "点击装备名打开装备详情弹层",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "E2",
+      "name": "弹层显示主属性/耐力",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "E3",
+      "name": "弹层显示四项副属性",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "E4",
+      "name": "弹层显示升级轨道档位",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "E5",
+      "name": "弹层显示数据来源链接（Wowhead/damijing）",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "E6",
+      "name": "来源链接为可点击 <a href>",
+      "pass": true,
+      "evidence": "链接数=2"
+    },
+    {
+      "id": "E7",
+      "name": "弹层显示宝石槽数量",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "E8",
+      "name": "弹层显示套装归属",
+      "pass": true,
+      "evidence": "套装=翡翠督军统御"
+    },
+    {
+      "id": "E9",
+      "name": "弹层提供 4 个轨道档位切换按钮",
+      "pass": true,
+      "evidence": "按钮=4"
+    },
+    {
+      "id": "E10",
+      "name": "切换轨道后弹层仍渲染正常",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "E11",
+      "name": "金多赞装备标注数值未公开（无空白/0 蒙混）",
+      "pass": true,
+      "evidence": "升级轨道档位老兵勇士英雄神话该装备装等 334，位于「神话」轨道最高档（334）。数据源按神话轨道最高装等 334 记录，各轨道属性数值未在数据中区分。装备属性"
+    },
+    {
+      "id": "F1",
+      "name": "来源筛选缩小候选池（raid）",
+      "pass": true,
+      "evidence": "筛选前=51 筛选后=7 期望=7"
+    },
+    {
+      "id": "F2",
+      "name": "筛选后命中数量同步更新",
+      "pass": true,
+      "evidence": "命中 7 件装备（来源/槽位/品质/属性筛选已应用）"
+    },
+    {
+      "id": "F3",
+      "name": "筛选芯片显示已选条件",
+      "pass": true,
+      "evidence": "芯片=1"
+    },
+    {
+      "id": "F4",
+      "name": "品质筛选生效",
+      "pass": true,
+      "evidence": "epic行=7"
+    },
+    {
+      "id": "F5",
+      "name": "无结果时显示友好空态",
+      "pass": true,
+      "evidence": "没有符合筛选条件的装备。请调整筛选或清空条件。"
+    },
+    {
+      "id": "F6",
+      "name": "无结果时命中数量为 0",
+      "pass": true,
+      "evidence": "命中 0 件装备（来源/槽位/品质/属性筛选已应用）"
+    },
+    {
+      "id": "F7",
+      "name": "一键清空筛选恢复候选池",
+      "pass": true,
+      "evidence": "清空后=51"
+    },
+    {
+      "id": "F8",
+      "name": "清空后筛选芯片清空",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "F9",
+      "name": "M4 提供“保存/应用常用筛选”UI",
+      "pass": false,
+      "evidence": "未发现常用筛选保存/应用入口"
+    },
+    {
+      "id": "F10",
+      "name": "M4 提供装等区间筛选控件",
+      "pass": true,
+      "evidence": "itemIlvlMin/itemIlvlMax 控件存在"
+    },
+    {
+      "id": "G1",
+      "name": "轨道图 4 条且档位刻度清晰",
+      "pass": true,
+      "evidence": "档位=24"
+    },
+    {
+      "id": "G2",
+      "name": "轨道显示区间范围",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "G3",
+      "name": "方案已选装备在轨道上高亮档位",
+      "pass": true,
+      "evidence": "高亮=1"
+    },
+    {
+      "id": "G4",
+      "name": "点击档位可联动目标档位",
+      "pass": true,
+      "evidence": "targetTrack=myth"
+    },
+    {
+      "id": "G5",
+      "name": "切换目标档位后候选池仍可用（非神话档位）",
+      "pass": true,
+      "evidence": "神话档候选=51 老兵档候选=1"
+    },
+    {
+      "id": "H1",
+      "name": "存在可测的完整套装样本",
+      "pass": true,
+      "evidence": "翡翠督军统御"
+    },
+    {
+      "id": "H8",
+      "name": "换装触发套装激活状态变化提示",
+      "pass": true,
+      "evidence": "toast=已装备：翡翠督军的狂怒肩铠 套装激活变化：「翡翠督军统御」激活 2 件套"
+    },
+    {
+      "id": "H2",
+      "name": "套装面板显示该套装",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "H3",
+      "name": "1 件时提示差 1 件",
+      "pass": true,
+      "evidence": "翡翠督军统御1 / 5 件差 1 件激活 2 件套悲凄死亡骑士之皿0 / 5 件未激活根之守护者仪仗0 / 2 件未激活"
+    },
+    {
+      "id": "H4",
+      "name": "2 件套激活状态正确",
+      "pass": true,
+      "evidence": "翡翠督军统御2 / 5 件已激活 2 件套悲凄死亡骑士之皿0 / 5 件未激活根之守护者仪仗0 / 2 件未激活美猴王狡"
+    },
+    {
+      "id": "H5",
+      "name": "5 件时显示 4 件套激活",
+      "pass": true,
+      "evidence": "翡翠督军统御5 / 5 件已激活 4 件套悲凄死亡骑士之皿0 / 5 件未激活根之守护者仪仗0 / 2 件未激活美猴王狡黠0 / 5 件未激活潜伏蝰蛇伏击0 /"
+    },
+    {
+      "id": "H6",
+      "name": "套装件数统计正确（5/总件数）",
+      "pass": true,
+      "evidence": "翡翠督军统御5 / 5 件已激活 4 件套"
+    },
+    {
+      "id": "H7",
+      "name": "点击套装弹出部件列表",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "I1",
+      "name": "宝石面板统计宝石槽数量",
+      "pass": true,
+      "evidence": "宝石槽 2 个已登记 0 颗充能沙石指环 · 槽 1未选择暴击急速精通全能充能沙石指环 · 槽 2未选择暴击急速精通全能"
+    },
+    {
+      "id": "I2",
+      "name": "宝石面板提供宝石登记入口",
+      "pass": true,
+      "evidence": "入口=2"
+    },
+    {
+      "id": "I3",
+      "name": "登记宝石属性偏好后计数更新",
+      "pass": true,
+      "evidence": "宝石槽 2 个已登记 1 颗充能沙石指环 · 槽 1未选择暴击急速精通全能充能沙石指环 · 槽 2未选择暴击急速精通全能"
+    },
+    {
+      "id": "I4",
+      "name": "宝石面板声明不计评分（不编造）",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "I5",
+      "name": "附魔槽位面板覆盖 14 个槽位",
+      "pass": true,
+      "evidence": "槽位=14"
+    },
+    {
+      "id": "I6",
+      "name": "已装备槽位的附魔下拉可用",
+      "pass": true,
+      "evidence": "finger"
+    },
+    {
+      "id": "I7",
+      "name": "选择附魔后登记到方案",
+      "pass": true,
+      "evidence": "enchants={\"finger\":\"240094\"}"
+    },
+    {
+      "id": "I8",
+      "name": "附魔面板声明不凭空计入评分",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "I9",
+      "name": "制造业面板存在",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "I10",
+      "name": "制造业面板说明可制造数量",
+      "pass": true,
+      "evidence": "数据库中 0 件装备标记为可制造（crafted=true）。当前数据集未包含可制造装备；装备卡片与候选列表会为可制造装"
+    },
+    {
+      "id": "I11",
+      "name": "制造业面板数量与数据一致",
+      "pass": true,
+      "evidence": "数据可制造=0"
+    },
+    {
+      "id": "J1",
+      "name": "空方案评分为 0 且不报错",
+      "pass": true,
+      "evidence": "total=0"
+    },
+    {
+      "id": "J2",
+      "name": "评分输出 0–100",
+      "pass": true,
+      "evidence": "total=75"
+    },
+    {
+      "id": "J3",
+      "name": "评分分 5 个维度",
+      "pass": true,
+      "evidence": "primary,sub,ilvl,set,source"
+    },
+    {
+      "id": "J4",
+      "name": "维度权重和为 100%",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "J5",
+      "name": "评分维度表 DOM 展示小分与权重",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "J6",
+      "name": "评分随装配实时变化",
+      "pass": true,
+      "evidence": "前=75 后=72"
+    },
+    {
+      "id": "J7",
+      "name": "较上次保存变化提示可见",
+      "pass": true,
+      "evidence": "（较上次 -3）"
+    },
+    {
+      "id": "J8",
+      "name": "评分口径声明（非实际 DPS）可见",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "K1",
+      "name": "对比视图选项加载两个方案",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "K2",
+      "name": "对比结果渲染评分对比条",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "K3",
+      "name": "对比属性表渲染",
+      "pass": true,
+      "evidence": "表=2"
+    },
+    {
+      "id": "K4",
+      "name": "对比含差异高亮样式（A/B 优）",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "K5",
+      "name": "对比含槽位对比区",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "K6",
+      "name": "槽位对比左右两栏均渲染（A 列非空）",
+      "pass": true,
+      "evidence": "A列=16 B列=16"
+    },
+    {
+      "id": "K7",
+      "name": "对比含差异要点 Top 项",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "K8",
+      "name": "对比提供“以某方案为基础新建”",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "K9",
+      "name": "以 A 为基础一键新建变体",
+      "pass": true,
+      "evidence": "方案数=5"
+    },
+    {
+      "id": "L1",
+      "name": "数据概览含版本/赛季",
+      "pass": true,
+      "evidence": "版本12.1.5 · 第二赛季（Season 17）构建号70448数据更新日期2026-11-21装备总数588 件团本 / 大秘境3 个 / 8 个升级轨道"
+    },
+    {
+      "id": "L2",
+      "name": "数据概览含更新日期",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "L3",
+      "name": "数据概览含 588 件装备",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "L4",
+      "name": "口径说明含 334",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "L5",
+      "name": "来源分工含 4 个来源",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "L6",
+      "name": "数据边界声明金多赞未公开数值",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "L7",
+      "name": "数据边界声明触发属性不精确模拟",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "L8",
+      "name": "来源清单渲染 5 张卡片且含装备数",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "L9",
+      "name": "团本清单渲染",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "L10",
+      "name": "大秘境清单渲染",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "L11",
+      "name": "附魔清单渲染 110 条",
+      "pass": true,
+      "evidence": "实际=110"
+    },
+    {
+      "id": "L12",
+      "name": "点击来源卡片弹出该来源装备列表",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "L13",
+      "name": "来源页可跳转到装备详情（双向可达）",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "L14",
+      "name": "来源页跳转后显示装备详情",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "M11-1",
+      "name": "空方案给出空态诊断提示",
+      "pass": true,
+      "evidence": "空方案提示当前方案尚未装配任何装备。点击槽位开始配装，评分与诊断将随装配实时更新。"
+    },
+    {
+      "id": "M11-2",
+      "name": "识别属性短板（副属性失衡/偏低提示）",
+      "pass": true,
+      "evidence": "副属性短板：全能全能偏低（当前 35 点，0.6%）。以下候选可补强该属性，收益为实际装配后的评分变化。【补强】精工辛多雷指环（+199 全能，评分 +5）【补"
+    },
+    {
+      "id": "M11-3",
+      "name": "短板建议含候选与收益说明",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "M11-4",
+      "name": "短板建议提供可应用候选按钮",
+      "pass": true,
+      "evidence": "候选=3"
+    },
+    {
+      "id": "M11-5",
+      "name": "点击建议可应用装配",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "M11-6",
+      "name": "满槽方案仍给出短板结论或可替换候选",
+      "pass": true,
+      "evidence": "副属性短板：急速急速偏低（当前 202 点，4.6%）。以下候选可补强该属性，收益为实际装配后的评分变化。【替换】哨兵的强酸锁链（+310 急速，评分 +1）【替换】诱人水泡指环（+316 急速，评分"
+    },
+    {
+      "id": "N1",
+      "name": "导出方案触发 Blob 生成",
+      "pass": true,
+      "evidence": "Blob 生成"
+    },
+    {
+      "id": "N2",
+      "name": "导出 JSON 含完整槽位与宝石附魔",
+      "pass": true,
+      "evidence": "大小=2290"
+    },
+    {
+      "id": "N3",
+      "name": "生成分享链接（URL 编码方案数据）",
+      "pass": true,
+      "evidence": "http://localhost/index.html#eyJhcHAiOiJ3b3ctcGxhbm5lciIsInZl"
+    },
+    {
+      "id": "N4",
+      "name": "从分享链接载入方案",
+      "pass": true,
+      "evidence": "方案数=6"
+    },
+    {
+      "id": "N5",
+      "name": "载入的分享方案槽位可还原",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "N6",
+      "name": "导入入口可触发文件选择",
+      "pass": true,
+      "evidence": "file"
+    },
+    {
+      "id": "N7",
+      "name": "导入非法数据给出明确错误提示（不静默失败）",
+      "pass": true,
+      "evidence": "装备：充电破风锤已装备：满溢希望壁垒已导出方案 JSON已从分享链接载入方案分享链接已复制已从分享链接载入方案导入失败：数据格式不正确（缺少 slots 字段）"
+    },
+    {
+      "id": "N8",
+      "name": "导入合法方案成功",
+      "pass": true,
+      "evidence": "方案数=8"
+    },
+    {
+      "id": "N9",
+      "name": "导入方案槽位按真实数据校验还原",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "O4",
+      "name": "卸下/重装备为可逆操作（槽位恢复）",
+      "pass": true,
+      "evidence": "卸下后=null"
+    },
+    {
+      "id": "O1",
+      "name": "无方案时工作台给出友好空态",
+      "pass": true,
+      "evidence": "尚未创建方案点击顶部「＋ 新建」创建方案后开始配装。"
+    },
+    {
+      "id": "O2",
+      "name": "无方案时方案管理给出空态",
+      "pass": true,
+      "evidence": "暂无方案还没有保存任何方案点击右上角「＋ 新建」创建第一个方案。"
+    },
+    {
+      "id": "O3",
+      "name": "无方案时不抛 JS 异常",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "Z1",
+      "name": "全流程无 window.onerror 异常",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "id": "Z2",
+      "name": "全流程无 console.error",
+      "pass": true,
+      "evidence": ""
+    }
+  ],
+  "issues": [
+    {
+      "severity": "P2",
+      "title": "M1 方案“收藏”操作缺失",
+      "detail": "规范 M1 明确列出方案操作含“收藏”。当前方案卡片仅有打开/复制/对比/分享/删除，无收藏（置顶/星标）入口，用户无法标记常用方案。",
+      "evidence": "方案卡片按钮：打开/复制/对比/分享/删除，无收藏"
+    },
+    {
+      "severity": "P2",
+      "title": "M4 “常用筛选”保存与复用功能缺失",
+      "detail": "规范 M4 要求“筛选条件可保存为常用筛选，下次直接套用”。代码中虽有 savedFilters 数组与 localStorage 读写（wow-planner.filters.v1），但全站无保存筛选、应用筛选的 UI 入口，该能力对用户不可用。",
+      "evidence": "候选面板/侧栏中未找到“常用筛选”保存或应用控件"
+    }
+  ],
+  "errors": [],
+  "consoleErrors": []
+}

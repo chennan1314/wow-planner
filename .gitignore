@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+*.log
+.tmp/
+work/cache/
+work/tmp/
+work/intermediate/
+work/KeystoneLoot-main/
