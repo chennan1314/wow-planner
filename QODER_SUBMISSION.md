@@ -4,7 +4,7 @@
 
 - 项目：WoW Planner
 - 项目类型：开源开发工具 / 游戏配装规划工具
-- GitHub 仓库：`填写你公开发布后的仓库 URL`
+- GitHub 仓库：https://github.com/chennan1314/wow-planner
 - 在线演示：https://120.53.93.82/wow-plan/
 
 ## 项目简介
