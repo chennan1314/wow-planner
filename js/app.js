@@ -49,10 +49,10 @@ var SOURCES = [
   { id: 'mplus',     name: '大秘境',     cls: 'src-mplus' },
   { id: 'catalyst',  name: '兑换（化生台）', cls: 'src-catalyst' },
   { id: 'labyrinth', name: '金多赞迷宫', cls: 'src-labyrinth' },
-  { id: 'world',     name: '世界掉落',   cls: 'src-world' },
+  { id: 'world',     name: '来源未标注', cls: 'src-world' },
 ];
-var SOURCE_LABEL = { raid: '团本', mplus: '大秘境', catalyst: '化生台', labyrinth: '金多赞', world: '世界' };
-var SOURCE_SHORT = { raid: '团本', mplus: '大秘境', catalyst: '化生台', labyrinth: '金多赞', world: '世界' };
+var SOURCE_LABEL = { raid: '团本', mplus: '大秘境', catalyst: '化生台', labyrinth: '金多赞', world: '未标注' };
+var SOURCE_SHORT = { raid: '团本', mplus: '大秘境', catalyst: '化生台', labyrinth: '金多赞', world: '未标注' };
 
 // —— 属性语义（名称与颜色全站统一）——
 var STAT_META = {
@@ -1559,7 +1559,7 @@ function sourceDesc(id) {
     mplus: '8 个大秘境的掉落装备。',
     catalyst: '化生台套装物品（65 件）。',
     labyrinth: '9 房间、难度 1–11；瓦杜用神话灵魂残片兑换 Myth 2/6 装备，另有 5 级珍玩与手部附魔。',
-    world: '世界掉落与任务奖励。',
+    world: '公开数据源未提供获取途径的装备（兜底分类），已在明细中标注「未标注来源」。',
   }[id] || '';
 }
 
