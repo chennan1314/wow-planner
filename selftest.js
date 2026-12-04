@@ -157,7 +157,7 @@ function wait(ms) { return new Promise((r) => setTimeout(r, ms)); }
   // ---- M4 来源筛选 ----
   const srcCounts = {};
   D.items.forEach((it) => { srcCounts[it.sourceType] = (srcCounts[it.sourceType] || 0) + 1; });
-  check('M4 覆盖 5 类来源', Object.keys(srcCounts).length === 5, JSON.stringify(srcCounts));
+  check('M4 来源分类完整', Object.keys(srcCounts).length === A.SOURCES_LENGTH, JSON.stringify(srcCounts));
   A.setFilter({ sources: ['raid'] });
   const filtered = D.items.filter((it) => it.sourceType === 'raid');
   check('M4 来源筛选命中数正确', filtered.length === srcCounts.raid, 'raid=' + filtered.length);
@@ -225,8 +225,9 @@ function wait(ms) { return new Promise((r) => setTimeout(r, ms)); }
     '概览含口径');
   check('M10 数据说明含来源分工', document.getElementById('sourceSplit').textContent.includes('KeystoneLoot'));
   check('M10 数据边界含金多赞声明', document.getElementById('dataBounds').textContent.includes('金多赞'));
-  check('M10 来源清单卡片渲染', document.getElementById('sourceCards').children.length === 5,
-    '卡片数=' + document.getElementById('sourceCards').children.length);
+  check('M10 来源清单卡片渲染',
+    document.getElementById('sourceCards').children.length === document.getElementById('sourceFilters').children.length,
+    '卡片数=' + document.getElementById('sourceCards').children.length + ' / 标签数=' + document.getElementById('sourceFilters').children.length);
 
   // ---- M12 分享/导出 ----
   A.saveCurrent(true);

@@ -975,3 +975,7 @@ a:hover { text-decoration: underline; }
 .item-row-delta .delta { font-size: 11px; font-variant-numeric: tabular-nums; padding: 1px 6px; border-radius: 6px; }
 .item-row-delta .delta.up { color: #63d08a; background: rgba(99,208,138,.10); }
 .item-row-delta .delta.down { color: #ef7b7b; background: rgba(239,123,123,.10); }
+
+/* PvP 来源配色 */
+.source-tag.src-pvp.on { color: #ff8fb0; border-color: #ff8fb0; background: rgba(255,143,176,.10); }
+.badge.src-pvp { color: #ff8fb0; border-color: rgba(255,143,176,.4); background: rgba(255,143,176,.10); }
