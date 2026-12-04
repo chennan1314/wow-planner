@@ -1503,6 +1503,10 @@ function renderDataView() {
   db.appendChild(diagCard('info', '装等口径统一 334', '所有装备装等统一采用 KeystoneLoot 神话轨道最高装等 334，不采用 MythicDrake 快照中的 344 等数值（口径不一致）。金多赞迷宫兑换装备同样按神话轨道最高 334 记录。'));
   db.appendChild(diagCard('warn', '金多赞 29 件属性数值未公开', '金多赞迷宫 29 件装备的属性数值全网未公开，已按 Icy Veins 权威规则标注副属性组合（不含数值），未做任何编造。数据中该部分条目以「副属性组合已标注，数值未公开」显式标注。'));
   db.appendChild(diagCard('info', '触发属性不做精确模拟', '饰品触发属性（statCombo / triggerStats）仅作「是否携带触发词条」提示，不模拟 RPPM 触发概率，不给出编造的精确数值。'));
+  db.appendChild(diagCard('warn', '制造业 / 地下堡 / 梦魇狩猎装备暂未收录',
+    '本赛季这些来源的装备（如潮汐制造 Spark of Tides 系列、地下堡层级奖励、梦魇狩猎宝箱装备）在当前数据集中为 0 件，公开数据源未提供可直接核验的完整清单，因此工具不提供这些来源的筛选，也不编造条目。'));
+  db.appendChild(diagCard('info', '装绑 / 战团绑定已标注',
+    '按装备绑定方式标注「装绑（装备后绑定）」与「战团绑定」。团本中通过战团绑定或装绑产出的装备仍需按团本归类，绑定只是获取后的交易属性，不等于来源。'));
   db.appendChild(diagCard('info', '宝石 / 附魔数值未在数据源中提供', '数据源仅提供附魔 ID 清单与装备宝石槽数量，未提供宝石、附魔的具体属性数值。方案中宝石、附魔可登记与管理，但其属性贡献不做无依据的精确化，避免误导。'));
 
   var sc = $('sourceCards'); clear(sc);
@@ -1631,6 +1635,8 @@ function renderModalBody(it) {
   info.appendChild(infoRow('副属性组合', combo || '无'));
   info.appendChild(infoRow('宝石槽', (it.sockets || 0) + ' 个'));
   info.appendChild(infoRow('可制造', it.crafted ? '是' : '否'));
+  var BIND_ZH = { boe: '装备后绑定', warband: '装备后战团绑定', bop: '拾取后绑定', unknown: '未标注' };
+  info.appendChild(infoRow('绑定', BIND_ZH[it.binding || 'unknown'] || '未标注'));
   info.appendChild(infoRow('来源明细', esc(it.sourceDetail || '未标注来源')));
   info.appendChild(infoRow('掉落', esc(it.drop || '未标注')));
   if (it.ilvlNote) info.appendChild(infoRow('数据备注', esc(it.ilvlNote)));
@@ -2117,6 +2123,8 @@ function renderItemList() {
     if (it.crafted) meta.appendChild(el('span', 'badge craft', '可制造'));
     if (it.set) meta.appendChild(el('span', 'badge set', it.set));
     if (it.ilvlNote && !hasRealStats(it)) meta.appendChild(el('span', 'badge miss', '数值未公开'));
+    if (it.binding === 'boe') meta.appendChild(el('span', 'badge boe', '装绑'));
+    else if (it.binding === 'warband') meta.appendChild(el('span', 'badge warband', '战团绑定'));
     if (it.sourceDetail) meta.appendChild(el('span', 'badge', esc(it.sourceDetail)));
     content.appendChild(meta);
 

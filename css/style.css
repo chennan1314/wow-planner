@@ -964,3 +964,7 @@ a:hover { text-decoration: underline; }
 .source-tag:hover { opacity: .85; }
 .source-tag.on { opacity: 1; box-shadow: 0 0 0 1px currentColor inset; }
 .source-tag .st-check { font-size: 11px; font-weight: 700; }
+
+/* 绑定类型标签 */
+.badge.boe { color: #ffcf6b; border-color: rgba(255,207,107,.45); background: rgba(255,207,107,.10); }
+.badge.warband { color: #9ad7ff; border-color: rgba(154,215,255,.4); background: rgba(154,215,255,.10); }

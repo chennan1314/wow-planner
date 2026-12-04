@@ -516,7 +516,10 @@ function wait(ms) { return new Promise((r) => setTimeout(r, ms)); }
   check('C2b 同时具备模式：结果须同时含暴击+急速', comboRows.length > 0 && allHaveBoth, '行数=' + comboRows.length);
 
   // C4 来源多选 + 装备数 + 高亮
-  check('C4 来源标签显示装备数', document.querySelector('#sourceFilters .source-tag[data-src="raid"]').textContent.includes('110 件'));
+  const raidCount = D.items.filter((it) => it.sourceType === 'raid').length;
+  check('C4 来源标签显示装备数',
+    document.querySelector('#sourceFilters .source-tag[data-src="raid"]').textContent.includes(raidCount + ' 件'),
+    '数据团本数=' + raidCount);
   clickSource('raid');
   check('C4b 来源选中高亮', document.querySelector('#sourceFilters .source-tag[data-src="raid"]').classList.contains('on'));
   const srcRows = [...document.querySelectorAll('#itemList [data-item-id]')];
