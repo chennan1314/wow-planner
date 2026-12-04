@@ -1,7 +1,7 @@
 {
   "summary": {
-    "total": 27,
-    "passed": 27,
+    "total": 23,
+    "passed": 23,
     "failed": 0
   },
   "results": [
@@ -21,7 +21,7 @@
       "id": "R1-3",
       "name": "A 列非空且显示方案 A 装备名",
       "pass": true,
-      "evidence": "A列文本长度=329"
+      "evidence": "A列文本长度=330"
     },
     {
       "id": "R1-4",
@@ -43,51 +43,27 @@
     },
     {
       "id": "R2-1",
-      "name": "装等最低/最高输入控件存在",
+      "name": "装等区间控件已移除（itemIlvlMin/itemIlvlMax 不存在）",
       "pass": true,
-      "evidence": "已存在"
+      "evidence": "已移除"
     },
     {
       "id": "R2-2",
-      "name": "区间 334–334 命中全部头部装备",
+      "name": "筛选状态不再包含 ilvlMin/ilvlMax 字段",
       "pass": true,
-      "evidence": "筛选前=51 筛选后=51"
+      "evidence": "filters 键=sources,search,slot,socketOnly,weaponType,stats,comboMode,set,sort,presetId"
     },
     {
       "id": "R2-3",
-      "name": "区间 334–400 命中（所有装备装等 334 落在区间内）",
+      "name": "移除装等控件后槽位候选仍正常渲染",
       "pass": true,
-      "evidence": "筛选后=51 期望=51"
+      "evidence": "候选行数=51"
     },
     {
       "id": "R2-4",
-      "name": "区间 400–400 无结果并显示空态",
+      "name": "装等列统一显示 334",
       "pass": true,
-      "evidence": "装备行数=0"
-    },
-    {
-      "id": "R2-5",
-      "name": "装等区间生成筛选芯片",
-      "pass": true,
-      "evidence": "装等：400 – 400×"
-    },
-    {
-      "id": "R2-6",
-      "name": "移除装等芯片后恢复候选池且芯片消失",
-      "pass": true,
-      "evidence": "清空后行数=51 芯片=0"
-    },
-    {
-      "id": "R2-7",
-      "name": "仅设装等下限 334 命中全部",
-      "pass": true,
-      "evidence": "行数=51"
-    },
-    {
-      "id": "R2-8",
-      "name": "一键清空重置装等输入框",
-      "pass": true,
-      "evidence": "min=\"\" max=\"\""
+      "evidence": "样例=装等 334"
     },
     {
       "id": "R3-1",

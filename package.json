@@ -4,7 +4,7 @@
   "description": "A static, explainable World of Warcraft Midnight Season 2 gear planner.",
   "main": "real_data.js",
   "scripts": {
-    "test": "node selftest.js"
+    "test": "node selftest.js && node test-e2e.js && node test-e2e-regression.js"
   },
   "keywords": ["world-of-warcraft", "wow", "gear-planner", "midnight", "static-site"],
   "author": "wow-planner contributors",

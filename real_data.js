@@ -6,7 +6,7 @@ window.WOW_REAL_DATA = {
     "build": 70448,
     "region": "CN",
     "demo": false,
-    "updated": "2026-11-21",
+    "updated": "2026-12-04",
     "source": "KeystoneLoot（装备清单/装等口径）+ MythicDrake（属性/槽位）+ damijing（中文名）+ Icy Veins（金多赞副属性组合）",
     "note": "所有装备的装等统一采用 **KeystoneLoot 神话轨道最高装等 334**，不采用 MythicDrake 快照里的 344 等数值（其超出 KeystoneLoot 神话轨道，口径不一致）。金多赞的迷宫兑换装备同样按神话轨道最高 334 记录。属性数值来自 MythicDrake，中文名来自 damijing。金多赞 29 件属性数值全网未公开，已按 Icy Veins 权威规则标注副属性组合（不含数值），未编造。",
     "ratingPerPercent": {
@@ -30955,11 +30955,13 @@ window.WOW_REAL_DATA = {
     "catalyst": 65,
     "sets": 16,
     "bySource": {
-      "raid": 110,
-      "world": 153,
+      "raid": 185,
+      "other": 6,
       "mplus": 222,
+      "crafted": 61,
       "labyrinth": 38,
-      "catalyst": 65
+      "catalyst": 65,
+      "pvp": 11
     }
   }
 };

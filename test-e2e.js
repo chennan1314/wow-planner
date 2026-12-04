@@ -117,11 +117,19 @@ check('A12', '关键渲染容器齐全（' + containers.length + ' 个）', miss
 const slotCards = qAll(document, '#slotGrid .slot-card');
 check('A13', '槽位网格渲染 16 个槽位卡片', slotCards.length === 16, '实际=' + slotCards.length);
 check('A14', '槽位卡片含未装备占位（空态）', has(document.getElementById('slotGrid'), '.slot-empty'), '');
-check('A15', '来源筛选渲染 5 个来源芯片', qAll(document, '#sourceFilters [data-src]').length === 5, '芯片=' + qAll(document, '#sourceFilters [data-src]').length);
+const srcChipCount = qAll(document, '#sourceFilters [data-src]').length;
+check('A15', '来源筛选芯片渲染完整', srcChipCount >= 5, '芯片=' + srcChipCount + '（数据中实际来源类别数）');
 check('A16', '来源芯片显示装备数量', /件/.test(text(document.getElementById('sourceFilters'))), text(document.getElementById('sourceFilters')));
 check('A17', '升级轨道渲染 4 条', qAll(document, '#sideTrackViz .track-row').length === 4, '轨道=' + qAll(document, '#sideTrackViz .track-row').length);
 check('A18', '套装筛选下拉含全部套装选项', qAll(document, '#setFilterSel option').length >= 17, '选项=' + qAll(document, '#setFilterSel option').length);
-check('A19', '评分维度表渲染 5 个维度', qAll(document, '#scoreDims tr').length === 6, '行=' + qAll(document, '#scoreDims tr').length);
+const dimRows = qAll(document, '#scoreDims tr');
+const scoringRows = dimRows.filter((r) => /%/.test(text(r)) && !/不计分/.test(text(r))).length;
+check('A19', '评分表仅 3 个计分维度 + 2 个不计分参考行',
+  scoringRows === A.DIM_WEIGHTS.length && A.DIM_WEIGHTS.length === 3 && dimRows.length === 6,
+  '计分行=' + scoringRows + ' 权重维度=' + A.DIM_WEIGHTS.length + ' 总行=' + dimRows.length);
+check('A19b', '评分表标注装等与来源可得性不计分',
+  /不计分/.test(text(document.getElementById('scoreDims'))) && /口径恒定/.test(text(document.getElementById('scoreDims'))),
+  '已标注');
 check('A20', '评分口径声明可见', /不等同于游戏内实际 DPS/.test(text(document.body)), '');
 check('A21', '页脚口径常驻 334', /334/.test(text(document.getElementById('statusbar'))), text(document.getElementById('statusbar')));
 check('A22', '方案容量上限在 UI 标注', /最多可保存/.test(text(document.getElementById('planCapacityNote'))), text(document.getElementById('planCapacityNote')));
@@ -132,8 +140,13 @@ let allIlvl334 = D.items.every((i) => i.ilvl === 334);
 check('B2', '全部装备装等 = 334（口径统一）', allIlvl334, '非334=' + D.items.filter((i) => i.ilvl !== 334).length);
 const srcReal = {};
 D.items.forEach((i) => { srcReal[i.sourceType] = (srcReal[i.sourceType] || 0) + 1; });
-check('B3', '来源分布 5 类且数量与 counts.bySource 一致',
-  JSON.stringify(srcReal) === JSON.stringify(D.counts.bySource), JSON.stringify(srcReal));
+const sortKeys = (o) => Object.keys(o).sort().reduce((acc, k) => { acc[k] = o[k]; return acc; }, {});
+check('B3', '来源分布与 counts.bySource 一致（单一真源）',
+  JSON.stringify(sortKeys(srcReal)) === JSON.stringify(sortKeys(D.counts.bySource)),
+  '数据=' + JSON.stringify(sortKeys(srcReal)) + ' counts=' + JSON.stringify(sortKeys(D.counts.bySource)));
+check('B3b', '来源类别数与界面芯片数一致',
+  Object.keys(srcReal).length === qAll(document, '#sourceFilters [data-src]').length,
+  '数据类别=' + Object.keys(srcReal).length + ' 芯片=' + qAll(document, '#sourceFilters [data-src]').length);
 check('B4', '升级轨道 4 条且神话最高 334', D.tracks.length === 4 && D.tracks[3].ranks[5] === 334, JSON.stringify(D.tracks.map((t) => t.name)));
 const setsReal = new Set(D.items.filter((i) => i.set).map((i) => i.set)).size;
 check('B5', '套装 16 个', setsReal === 16, '实际=' + setsReal);
@@ -248,14 +261,16 @@ A.switchPlan(A.plans[0].id, true);
 const cp = A.currentPlan();
 Object.keys(cp.slots).forEach((k) => { cp.slots[k] = null; });
 A.renderAll();
-const headItem = D.items.find((i) => i.slot === 'head');
 // 通过点击槽位卡片打开候选面板
 const headCard = qAll(document, '#slotGrid .slot-card').find((c) => c.dataset.slot === 'head_0');
 click(headCard);
 check('D1', '点击槽位打开候选选择面板', !document.getElementById('itemPicker').classList.contains('hidden'), '');
 check('D2', '候选面板显示命中数量', /命中\s*\d+\s*件/.test(text(document.getElementById('pickerCount'))), text(document.getElementById('pickerCount')));
-// 选择一件头部装备
-const headRow = qAll(document, '#itemList .item-row').find((r) => r.dataset.itemId === String(headItem.id));
+// 选择一件头部装备：必须从当前职业过滤后的候选行取样，不能直接取全库第一条
+const headRow = qAll(document, '#itemList .item-row').find((r) => r.dataset.itemId);
+const headItem = headRow
+  ? D.items.find((i) => String(i.id) === headRow.dataset.itemId)
+  : D.items.find((i) => i.slot === 'head');
 check('D3', '候选列表含目标装备行', !!headRow, headItem.name);
 click(headRow);
 check('D4', '点击候选即装配到槽位', cp.slots['head_0'] === String(headItem.id), 'slots.head_0=' + cp.slots['head_0']);
@@ -339,15 +354,17 @@ const raidRows = qAll(document, '#itemList .item-row').length;
 check('F1', '来源筛选缩小候选池（raid）', raidRows < totalRows && raidRows === raidCount, '筛选前=' + totalRows + ' 筛选后=' + raidRows + ' 期望=' + raidCount);
 check('F2', '筛选后命中数量同步更新', /命中\s*\d+/.test(text(document.getElementById('pickerCount'))), text(document.getElementById('pickerCount')));
 check('F3', '筛选芯片显示已选条件', qAll(document, '#filterChips .filter-chip').length >= 1, '芯片=' + qAll(document, '#filterChips .filter-chip').length);
-// 品质筛选
-setVal(document.getElementById('itemQualitySel'), 'epic');
-const epicRows = qAll(document, '#itemList .item-row').length;
-check('F4', '品质筛选生效', epicRows <= raidRows, 'epic行=' + epicRows);
+// 品质筛选：588 件中 582 件史诗，无区分度，控件已按设计移除（红线：不得复活）
+const hasQualitySel = !!document.getElementById('itemQualitySel');
+check('F4', '品质筛选控件已按设计移除', !hasQualitySel,
+  hasQualitySel ? '控件被重新加回，违反设计红线（品质无区分度）' : '已移除');
+check('F4b', '可制造筛选控件也已移除', !document.getElementById('itemCraftedOnly'), '已移除');
 // 关键词搜索
-setVal(document.getElementById('itemQualitySel'), '');
 document.getElementById('itemSearch').value = 'zzz不存在的装备名';
 fire(document.getElementById('itemSearch'), 'input');
-check('F5', '无结果时显示友好空态', /没有符合筛选条件/.test(text(document.getElementById('itemList'))), text(document.getElementById('itemList')).slice(0, 40));
+check('F5', '无结果时显示友好空态与归因建议',
+  /无匹配装备/.test(text(document.getElementById('filterEmpty'))) && /建议/.test(text(document.getElementById('filterEmpty'))),
+  text(document.getElementById('filterEmpty')).slice(0, 60));
 check('F6', '无结果时命中数量为 0', /命中 0 件/.test(text(document.getElementById('pickerCount'))), text(document.getElementById('pickerCount')));
 // 一键清空
 click(document.getElementById('btnClearFilters'));
@@ -364,25 +381,25 @@ if (!presetUI) {
     '规范 M4 要求“筛选条件可保存为常用筛选，下次直接套用”。代码中虽有 savedFilters 数组与 localStorage 读写（wow-planner.filters.v1），但全站无保存筛选、应用筛选的 UI 入口，该能力对用户不可用。',
     '候选面板/侧栏中未找到“常用筛选”保存或应用控件');
 }
-// 装等区间筛选（规范 M4）
-const hasIlvlRangeUI = !!q(document, '#itemIlvlMin') && !!q(document, '#itemIlvlMax');
-check('F10', 'M4 提供装等区间筛选控件', hasIlvlRangeUI, hasIlvlRangeUI ? 'itemIlvlMin/itemIlvlMax 控件存在' : '未发现装等区间控件');
-if (!hasIlvlRangeUI) {
-  issue('P2', 'M4 缺少装等区间筛选控件',
-    '规范 M4 要求附加筛选含“装等区间”。当前筛选仅支持来源/槽位/品质/宝石槽/可制造/关键词，无装等区间输入控件，用户无法按装等范围缩小候选池（仅能借关键词间接搜索）。',
-    '候选面板筛选栏未发现装等区间控件');
-}
+// 装等区间：全部装备装等统一 334，无区分度，控件已按设计移除（红线：不得复活）
+const hasIlvlRangeUI = !!q(document, '#itemIlvlMin') || !!q(document, '#itemIlvlMax');
+check('F10', '装等区间控件已按设计移除', !hasIlvlRangeUI,
+  hasIlvlRangeUI ? '控件被重新加回，违反设计红线（全库装等统一 334，区间无区分度）' : '已移除');
 
 /* ---------- G. M5 升级轨道 ---------- */
-check('G1', '轨道图 4 条且档位刻度清晰', qAll(document, '#sideTrackViz .track-step').length === 24, '档位=' + qAll(document, '#sideTrackViz .track-step').length);
-check('G2', '轨道显示区间范围', /279–295/.test(text(document.getElementById('sideTrackViz'))) && /318–334/.test(text(document.getElementById('sideTrackViz'))), '');
+check('G1', '轨道图 4 条且刻度分段齐全',
+  qAll(document, '#sideTrackViz .track-row').length === 4 && qAll(document, '#sideTrackViz .track-seg').length === 24,
+  '轨道=' + qAll(document, '#sideTrackViz .track-row').length + ' 刻度=' + qAll(document, '#sideTrackViz .track-seg').length);
+check('G2', '轨道显示装等区间',
+  /279–295/.test(text(document.getElementById('sideTrackViz'))) && /318–334/.test(text(document.getElementById('sideTrackViz'))), '');
 // 方案装等分布高亮
 const equippedIlvls = Object.keys(A.currentPlan().slots).map((k) => A.getItem(A.currentPlan().slots[k])).filter((i) => i).map((i) => i.ilvl);
-check('G3', '方案已选装备在轨道上高亮档位', qAll(document, '#sideTrackViz .track-step.has-plan').length > 0, '高亮=' + qAll(document, '#sideTrackViz .track-step.has-plan').length);
-// 点击档位
-const mythStep = q(document, '#sideTrackViz .track-step[data-track="myth"][data-rank="334"]');
-click(mythStep);
-check('G4', '点击档位可联动目标档位', A.currentPlan().targetTrack === 'myth', 'targetTrack=' + A.currentPlan().targetTrack);
+check('G3', '方案已选装备在轨道上高亮刻度', qAll(document, '#sideTrackViz .track-seg.has-plan').length > 0,
+  '高亮=' + qAll(document, '#sideTrackViz .track-seg.has-plan').length);
+// 点击刻度段联动目标档位
+const mythSeg = qAll(document, '#sideTrackViz .track-seg[data-track="myth"]').slice(-1)[0];
+click(mythSeg);
+check('G4', '点击刻度段可联动目标档位', A.currentPlan().targetTrack === 'myth', 'targetTrack=' + A.currentPlan().targetTrack);
 // 切换到非神话轨道，候选池是否可用
 openPicker(document, 'head_0');
 const rowsMyth = qAll(document, '#itemList .item-row').length;
@@ -529,7 +546,7 @@ check('K9', '以 A 为基础一键新建变体', A.plans.length === plansBeforeN
 A.switchView('data');
 const ovText = text(document.getElementById('dataOverview'));
 check('L1', '数据概览含版本/赛季', /12\.1\.5/.test(ovText) && /第二赛季/.test(ovText), ovText.slice(0, 80));
-check('L2', '数据概览含更新日期', /2026-11-21/.test(ovText), '');
+check('L2', '数据概览含数据更新日期（与 D.meta.updated 一致）', ovText.indexOf(D.meta.updated) >= 0, 'D.meta.updated=' + D.meta.updated);
 check('L3', '数据概览含 588 件装备', /588 件/.test(ovText), '');
 check('L4', '口径说明含 334', /334/.test(ovText), '');
 const spText = text(document.getElementById('sourceSplit'));
@@ -537,7 +554,10 @@ check('L5', '来源分工含 4 个来源', ['KeystoneLoot', 'MythicDrake', 'dami
 const dbText = text(document.getElementById('dataBounds'));
 check('L6', '数据边界声明金多赞未公开数值', /金多赞/.test(dbText) && /未公开|未编造/.test(dbText), '');
 check('L7', '数据边界声明触发属性不精确模拟', /触发属性/.test(dbText) && /不.*模拟|不做精确/.test(dbText), '');
-check('L8', '来源清单渲染 5 张卡片且含装备数', qAll(document, '#sourceCards .source-card').length === 5 && /件/.test(text(document.getElementById('sourceCards'))), '');
+const srcCardN = qAll(document, '#sourceCards .source-card').length;
+check('L8', '来源清单卡片数与数据来源类别一致且含装备数',
+  srcCardN === Object.keys(D.counts.bySource).length && /件/.test(text(document.getElementById('sourceCards'))),
+  '卡片=' + srcCardN + ' 数据类别=' + Object.keys(D.counts.bySource).length);
 check('L9', '团本清单渲染', document.getElementById('raidList').children.length >= 1, '');
 check('L10', '大秘境清单渲染', document.getElementById('dungeonList').children.length >= 1, '');
 check('L11', '附魔清单渲染 110 条', qAll(document, '#enchantList .dump-item').length === 110, '实际=' + qAll(document, '#enchantList .dump-item').length);
@@ -654,14 +674,17 @@ window.document.createElement = function (tag) {
   return node;
 };
 A.importPlan();
-check('N6', '导入入口可触发文件选择', !!capturedInput && capturedInput.type === 'file', capturedInput ? capturedInput.type : '无');
+// 立刻快照：后续 renderAll 还会创建别的 input，late-bind 会拿错元素
+const importInput = capturedInput;
+check('N6', '导入入口可触发文件选择', !!importInput && importInput.type === 'file', importInput ? importInput.type : '无');
 function setInputFiles(input, files) {
   Object.defineProperty(input, 'files', { value: files, configurable: true, writable: true });
 }
-if (capturedInput && capturedInput.onchange) {
+if (importInput) {
   const badFile = new window.File(['{"foo":1}'], 'bad.json', { type: 'application/json' });
-  setInputFiles(capturedInput, [badFile]);
-  capturedInput.onchange({ target: { files: [badFile] } });
+  setInputFiles(importInput, [badFile]);
+  if (typeof importInput.onchange === 'function') importInput.onchange();
+  else importInput.dispatchEvent(new window.Event('change', { bubbles: true }));
 }
 // FileReader 异步，等待一拍后检查 toast
 setTimeout(() => {
@@ -674,9 +697,10 @@ setTimeout(() => {
     slots: { head_0: D.items.find((i) => i.slot === 'head').id },
   });
   const goodFile = new window.File([goodPayload], 'good.json', { type: 'application/json' });
-  setInputFiles(capturedInput, [goodFile]);
+  setInputFiles(importInput, [goodFile]);
   const plansBeforeGood = A.plans.length;
-  capturedInput.onchange({ target: { files: [goodFile] } });
+  if (typeof importInput.onchange === 'function') importInput.onchange();
+  else importInput.dispatchEvent(new window.Event('change', { bubbles: true }));
   setTimeout(() => {
     check('N8', '导入合法方案成功', A.plans.length === plansBeforeGood + 1 && A.plans.some((p) => p.name === '导入测试方案'), '方案数=' + A.plans.length);
     check('N9', '导入方案槽位按真实数据校验还原', (() => {
@@ -706,7 +730,7 @@ setTimeout(() => {
     check('O3', '无方案时不抛 JS 异常', bootInfo.errors.length === 0, bootInfo.errors.slice(0, 2).join(' | '));
     finishReport();
   }, 150);
-}, 150);
+}, 500);
 
 function currentIdReset() {
   try { window.localStorage.setItem('wow-planner.current.v1', ''); } catch (e) {}

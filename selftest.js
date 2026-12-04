@@ -20,6 +20,8 @@ const dom = new JSDOM(html, {
   runScripts: 'dangerously',
   pretendToBeVisual: true,
   beforeParse(window) {
+    // jsdom 未实现 scrollTo，注入空实现避免 stderr 噪音掩盖真实错误
+    window.scrollTo = function () {};
     // localStorage 兜底（jsdom 已内置，这里确保可用）
     // 捕获错误
     window.addEventListener('error', (e) => {
@@ -243,6 +245,27 @@ function wait(ms) { return new Promise((r) => setTimeout(r, ms)); }
   const b64 = window.btoa(unescape(encodeURIComponent(payload))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
   const back = decodeURIComponent(escape(window.atob(b64.replace(/-/g, '+').replace(/_/g, '/') + '=='.slice(0, (4 - b64.length % 4) % 4))));
   check('M12 分享链接 base64 往返', JSON.parse(back).slots.head_0 === headItem.id, '解码成功');
+
+  // ---- 评分口径红线：不得存在恒为满分的死权重 ----
+  const wsum = A.DIM_WEIGHTS.reduce((n, d) => n + d.weight, 0);
+  check('S1 评分权重合计为 1', Math.abs(wsum - 1) < 1e-9, '合计=' + wsum.toFixed(4));
+  check('S2 装等维度已移出总分', A.DIM_WEIGHTS.every((d) => d.key !== 'ilvl'),
+    '维度=' + A.DIM_WEIGHTS.map((d) => d.key).join(','));
+  check('S3 来源可得性不计入强度总分', A.DIM_WEIGHTS.every((d) => d.key !== 'source'),
+    '维度=' + A.DIM_WEIGHTS.map((d) => d.key).join(','));
+  const emptyStats = A.planStats({});
+  const emptyScore = A.computeScore({ slots: {}, specId: '' }, emptyStats);
+  check('S4 空方案评分为 0（无固定底分）', emptyScore.total === 0, 'total=' + emptyScore.total);
+  // 同一槽位最强/最弱装备必须产生不同评分，证明分数有区分度
+  const plateHeads = D.items.filter((i) => i.slot === 'head' && i.armorType === 'plate')
+    .sort((a, b) => (b.stats.primary || 0) - (a.stats.primary || 0));
+  if (plateHeads.length >= 2) {
+    const sl1 = { head_0: plateHeads[0].id };
+    const sl2 = { head_0: plateHeads[plateHeads.length - 1].id };
+    const sc1 = A.computeScore({ slots: sl1, specId: '' }, A.planStats(sl1)).total;
+    const sc2 = A.computeScore({ slots: sl2, specId: '' }, A.planStats(sl2)).total;
+    check('S5 不同装备组合评分有区分度（无恒定偏移）', sc1 !== sc2, '强=' + sc1 + ' 弱=' + sc2);
+  }
 
   // ---- 渲染无错误 ----
   check('全视图渲染无 JS 异常', errors.length === 0, errors.slice(0, 3).join(' | '));

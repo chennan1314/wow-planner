@@ -987,3 +987,10 @@ a:hover { text-decoration: underline; }
 /* 其他来源配色 */
 .source-tag.src-other.on { color: #a8b6c9; border-color: #a8b6c9; background: rgba(168,182,201,.10); }
 .badge.src-other { color: #a8b6c9; border-color: rgba(168,182,201,.4); background: rgba(168,182,201,.10); }
+
+/* 评分表中不计入总分的参考行 */
+.dim-table tr.dim-ref td { color: var(--dim); font-size: 11px; }
+
+/* 方案收藏 */
+.plan-card.is-fav { box-shadow: inset 3px 0 0 var(--gold); }
+.fav-btn.on { color: var(--gold); border-color: var(--gold); }

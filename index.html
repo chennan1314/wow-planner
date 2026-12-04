@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>魔兽世界 12.1.5 第二赛季 · 配装工作台</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230d1117%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2716%27 text-anchor=%27middle%27 fill=%27%2338bdf8%27%3E%E2%9A%94%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="css/style.css?v=20261205c">
+<link rel="stylesheet" href="css/style.css?v=20261205e">
 </head>
 <body>
 <div class="app">
@@ -164,7 +164,7 @@
                 <span>仅含宝石槽</span>
               </label>
               <div class="preset-actions">
-                <button class="small" id="btnSavePreset">存为预设</button>
+                <button class="small" id="btnSavePreset" data-preset>存为常用筛选</button>
                 <button class="small" id="btnManagePresets">管理预设</button>
               </div>
             </div>
@@ -205,7 +205,7 @@
               <span class="meta">/ 100<span id="scoreDelta" class="score-delta"></span></span>
             </div>
             <table class="dim-table" id="scoreDims"></table>
-            <p class="note">评分口径：按专精职责对主属性与四项副属性加权，再归一化至 100 分。基于当前数据与权重的通用估算，<b>不等同于游戏内实际 DPS/强度</b>，精确数值请用 Raidbots 模拟。</p>
+            <p class="note">评分口径：仅由<b>主属性（44%）、副属性构成（44%）、套装完整度（12%）</b>三项加权，归一化到 0–100。装等因全库统一 334、无区分度，只做展示不计分；来源可得性衡量获取难度而非强度，单独展示不计分。这是可解释的相对排序参考，<b>不等同于游戏内实际 DPS/强度</b>，精确数值请用 Raidbots 模拟。</p>
 
             <h3>短板诊断与建议</h3>
             <div class="diagnosis" id="diagnosis"></div>
@@ -402,7 +402,7 @@
 
 <div class="toast-wrap" id="toastWrap"></div>
 
-<script src="real_data.js?v=20261205c"></script>
-<script src="js/app.js?v=20261205c"></script>
+<script src="real_data.js?v=20261205e"></script>
+<script src="js/app.js?v=20261205e"></script>
 </body>
 </html>

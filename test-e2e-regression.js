@@ -94,54 +94,29 @@ check('R1-5', '差异槽位被高亮标记', diffPairs > 0, 'diff 盒数=' + dif
 check('R1-6', 'A 列与 B 列内容确实不同（独立节点）', text(colA) !== text(colB), 'A=' + text(colA).slice(0, 40) + ' vs B=' + text(colB).slice(0, 40));
 
 /* =========================================================================
- * 修复 2：P2-3 装等区间筛选
+ * 修复 2：装等区间筛选已移除（设计红线，勿复活）
+ * 背景：全部装备装等统一 334，区间筛选无区分度，app.js 已删除 itemIlvlMin/Max。
+ * 本组用例改为断言控件确实不存在，防止有人为了过测试把死控件加回来。
  * ========================================================================= */
-console.log('\n【修复 2】P2-3 装等区间筛选');
+console.log('\n【修复 2】装等区间筛选已移除（红线校验）');
 A.switchPlan(A.plans[0].id, true);
 A.plans[0].specId = '';
-A.setFilter({ sources: [], search: '', quality: '', socketOnly: false, craftedOnly: false, ilvlMin: '', ilvlMax: '' });
+A.setFilter({ sources: [], search: '', socketOnly: false });
 A.renderAll();
-check('R2-1', '装等最低/最高输入控件存在', !!q('#itemIlvlMin') && !!q('#itemIlvlMax'), q('#itemIlvlMin') ? '已存在' : '缺失');
-// 打开头部候选面板
+check('R2-1', '装等区间控件已移除（itemIlvlMin/itemIlvlMax 不存在）',
+  !q('#itemIlvlMin') && !q('#itemIlvlMax'),
+  q('#itemIlvlMin') || q('#itemIlvlMax') ? '控件被重新加回，违反设计红线' : '已移除');
+check('R2-2', '筛选状态不再包含 ilvlMin/ilvlMax 字段',
+  A.filters ? (A.filters.ilvlMin === undefined && A.filters.ilvlMax === undefined) : true,
+  'filters 键=' + Object.keys(A.filters || {}).join(','));
+// 打开头部候选面板，确认槽位筛选仍可用（基线不回归）
 const headCard = qAll('#slotGrid .slot-card').find((c) => c.dataset.slot === 'head_0');
 click(headCard);
-const totalRows = qAll('#itemList .item-row').length;
-// 区间 334–334：数据全部装等 334，应命中全部
-setIlvl(document.getElementById('itemIlvlMin'), '334');
-setIlvl(document.getElementById('itemIlvlMax'), '334');
-const rows334 = qAll('#itemList .item-row').length;
-check('R2-2', '区间 334–334 命中全部头部装备', rows334 === totalRows && totalRows > 0, '筛选前=' + totalRows + ' 筛选后=' + rows334);
-// 区间上限 400（超过最高装等 334）→ 无结果空态
-setIlvl(document.getElementById('itemIlvlMin'), '334');
-setIlvl(document.getElementById('itemIlvlMax'), '400');
-// 334–400 也应命中（所有装备 334 在区间内）
-const rows400 = qAll('#itemList .item-row').length;
-check('R2-3', '区间 334–400 命中（所有装备装等 334 落在区间内）', rows400 === totalRows, '筛选后=' + rows400 + ' 期望=' + totalRows);
-// 区间下限 400 → 空态（空态占位 div 也带 item-row 类，判断实际装备行）
-setIlvl(document.getElementById('itemIlvlMin'), '400');
-setIlvl(document.getElementById('itemIlvlMax'), '400');
-const rowsEmpty = qAll('#itemList .item-row').filter((r) => r.dataset.itemId).length;
-check('R2-4', '区间 400–400 无结果并显示空态', rowsEmpty === 0 && /没有符合筛选条件/.test(text(document.getElementById('itemList'))), '装备行数=' + rowsEmpty);
-// 芯片可移除
-const ilvlChip = qAll('#filterChips .filter-chip').find((c) => /装等/.test(text(c)));
-check('R2-5', '装等区间生成筛选芯片', !!ilvlChip, ilvlChip ? text(ilvlChip) : '无芯片');
-if (ilvlChip) {
-  click(ilvlChip.querySelector('button'));
-  const rowsAfter = qAll('#itemList .item-row').length;
-  const chipsAfter = qAll('#filterChips .filter-chip').filter((c) => /装等/.test(text(c))).length;
-  check('R2-6', '移除装等芯片后恢复候选池且芯片消失', rowsAfter === totalRows && chipsAfter === 0, '清空后行数=' + rowsAfter + ' 芯片=' + chipsAfter);
-} else {
-  check('R2-6', '移除装等芯片后恢复候选池且芯片消失', false, '无装等芯片可移除');
-}
-// 单边区间（仅下限）
-setIlvl(document.getElementById('itemIlvlMin'), '334');
-setIlvl(document.getElementById('itemIlvlMax'), '');
-fire(document.getElementById('itemIlvlMin'), 'input');
-const rowsMin = qAll('#itemList .item-row').length;
-check('R2-7', '仅设装等下限 334 命中全部', rowsMin === totalRows, '行数=' + rowsMin);
-// 清空按钮重置装等输入
-click(document.getElementById('btnClearFilters'));
-check('R2-8', '一键清空重置装等输入框', document.getElementById('itemIlvlMin').value === '' && document.getElementById('itemIlvlMax').value === '', 'min="' + document.getElementById('itemIlvlMin').value + '" max="' + document.getElementById('itemIlvlMax').value + '"');
+const totalRows = qAll('#itemList .item-row').filter((r) => r.dataset.itemId).length;
+check('R2-3', '移除装等控件后槽位候选仍正常渲染', totalRows > 0, '候选行数=' + totalRows);
+check('R2-4', '装等列统一显示 334',
+  qAll('#itemList .item-row .ir-ilvl').every((e) => /334/.test(text(e))),
+  '样例=' + (qAll('#itemList .item-row .ir-ilvl')[0] ? text(qAll('#itemList .item-row .ir-ilvl')[0]) : '无'));
 
 /* =========================================================================
  * 修复 3：P2-4 满槽短板无可替换候选

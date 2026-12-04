@@ -43,7 +43,7 @@ var ENCHANT_SLOTS = [
   { k: 'neck', n: '颈部' }, { k: 'trinket', n: '饰品' },
 ];
 
-// —— 5 类装备来源（数据中真实存在的 sourceType）——
+// —— 7 类装备来源（与 real_data counts.bySource 保持单一真源，勿硬编码数量）——
 var SOURCES = [
   { id: 'raid',      name: '团本',       cls: 'src-raid' },
   { id: 'mplus',     name: '大秘境',     cls: 'src-mplus' },
@@ -135,12 +135,14 @@ function roleForSpec(specId) {
   if (/(奥术|火焰|冰霜|暗影|痛苦|毁灭|元素|平衡|湮灭|增辉)/.test(name)) return 'caster';
   return 'melee';
 }
+// 评分权重（仅参与总分的三维，合计 1.00）
+// 说明：装等维度已移出总分——全库装等统一 334，ilvlScore 恒为 100，
+// 作为权重会让每个方案固定白拿 20 分、把真实差异压缩到 20–100 区间。
+// 来源可得性也不再计入强度总分（它衡量获取难度，不是强度），单独展示。
 var DIM_WEIGHTS = [
-  { key: 'primary', label: '主属性', weight: 0.30, color: 'var(--c-primary)' },
-  { key: 'sub',     label: '副属性构成', weight: 0.30, color: 'var(--c-crit)' },
-  { key: 'ilvl',    label: '装等水平', weight: 0.20, color: 'var(--gold)' },
+  { key: 'primary', label: '主属性', weight: 0.44, color: 'var(--c-primary)' },
+  { key: 'sub',     label: '副属性构成', weight: 0.44, color: 'var(--c-crit)' },
   { key: 'set',     label: '套装完整度', weight: 0.12, color: 'var(--c-mastery)' },
-  { key: 'source',  label: '来源可得性', weight: 0.08, color: 'var(--c-versatility)' },
 ];
 
 // —— 方案存储 ——
@@ -325,7 +327,7 @@ function planStats(slots) {
         });
       }
       if (it.set) setCount[it.set] = (setCount[it.set] || 0) + 1;
-      srcTypes[it.sourceType] = 1;
+      srcTypes[it.sourceType] = (srcTypes[it.sourceType] || 0) + 1;
       var il = it.ilvl || 0;
       ilvlSum += il;
       if (il < minIlvl) minIlvl = il;
@@ -337,6 +339,7 @@ function planStats(slots) {
     avgIlvl: count ? ilvlSum / count : 0,
     minIlvl: count ? minIlvl : 0,
     sourceCount: Object.keys(srcTypes).length,
+    sourceBreakdown: srcTypes,
   };
 }
 
@@ -443,7 +446,7 @@ function computeScore(plan, stats) {
   var weightedSub = sum.crit * refs.weight.crit + sum.haste * refs.weight.haste +
                     sum.mastery * refs.weight.mastery + sum.versatility * refs.weight.versatility;
   var subScore = refs.subMax > 0 ? Math.min(100, (weightedSub / refs.subMax) * 100) : 0;
-  // 装等维度（口径上限 334）
+  // 装等：口径恒定（全库 334），只做展示，不计入总分
   var ilvlScore = stats.count ? Math.min(100, (stats.avgIlvl / 334) * 100) : 0;
   // 套装维度：取完整度最高的套装，按 5 件 + 激活情况计
   var setScore = 0;
@@ -455,19 +458,32 @@ function computeScore(plan, stats) {
     if (s > setScore) setScore = s;
   });
   setScore = Math.min(100, setScore);
-  // 来源可得性维度
-  var sourceScore = Math.min(100, (stats.sourceCount / SOURCES.length) * 100);
+  // 来源可得性：与强度无关，单独展示。口径 = 单一来源越集中越易获取
+  // （旧口径 sourceCount/SOURCES.length 是"来源越杂越高分"，语义相反，已废弃）
+  var distinct = Object.keys(stats.sourceBreakdown || {}).length;
+  var maxShare = 0;
+  var bd = stats.sourceBreakdown || {};
+  Object.keys(bd).forEach(function (k) {
+    var share = stats.count ? bd[k] / stats.count : 0;
+    if (share > maxShare) maxShare = share;
+  });
+  var availability = Math.round(maxShare * 100);
 
   var dims = {
     primary: Math.round(primaryScore),
     sub: Math.round(subScore),
     ilvl: Math.round(ilvlScore),
     set: Math.round(setScore),
-    source: Math.round(sourceScore),
+    source: availability,
   };
   var total = 0;
   DIM_WEIGHTS.forEach(function (dm) { total += dims[dm.key] * dm.weight; });
-  return { total: Math.round(Math.min(100, total)), dims: dims, refs: refs };
+  return {
+    total: Math.round(Math.min(100, total)),
+    dims: dims, refs: refs,
+    availability: availability,
+    distinctSources: distinct,
+  };
 }
 function setTotalPieces(setName) {
   var n = 0;
@@ -478,7 +494,8 @@ function setTotalPieces(setName) {
 /* ==========================================================================
  * 4. 筛选状态（M4 · 按 docs/filter-design.md 重做）
  * 设计红线：只保留数据有区分度的维度。已移除死控件：
- *   - 可制造 crafted：数据全 false，勾选必空 → 移除
+ *   - 品质 quality：588 件中 582 件史诗，无区分度 → 移除
+ *   - 注意：制造业为独立来源（sourceType=crafted，61 件），不是筛选开关，勿按旧注释误删
  *   - 装等区间 ilvl：装备装等全为 334，无区分度 → 移除
  *   - 品质 quality：588 件中 582 件史诗，无区分度 → 移除
  *   - 轨道档位过滤联动：非 334 档位恒为空 → 移除（轨道仅展示）
@@ -848,6 +865,24 @@ function renderScore() {
     tr.appendChild(td);
     tbl.appendChild(tr);
   });
+  // 不计入总分的参考项：装等口径恒定、来源可得性单独展示
+  var trRef = el('tr', 'dim-ref');
+  trRef.appendChild(el('td', '', '装等（不计分）'));
+  trRef.appendChild(el('td', 'num', score.dims.ilvl || 0));
+  trRef.appendChild(el('td', 'num', '—'));
+  var refTd1 = el('td', '');
+  refTd1.appendChild(el('span', 'muted', '全库统一 334，口径恒定'));
+  trRef.appendChild(refTd1);
+  tbl.appendChild(trRef);
+
+  var trAv = el('tr', 'dim-ref');
+  trAv.appendChild(el('td', '', '来源可得性（不计分）'));
+  trAv.appendChild(el('td', 'num', score.availability + '%'));
+  trAv.appendChild(el('td', 'num', '—'));
+  var refTd2 = el('td', '');
+  refTd2.appendChild(el('span', 'muted', '单一来源占比越高越易获取 · 共 ' + score.distinctSources + ' 类来源'));
+  trAv.appendChild(refTd2);
+  tbl.appendChild(trAv);
 }
 
 // 短板诊断与建议（M11）
@@ -1223,6 +1258,9 @@ function renderSideTracks() {
     t.ranks.forEach(function (r) {
       var seg = el('div', 'track-seg' + (equippedIlvls.indexOf(r) >= 0 ? ' has-plan' : ''));
       seg.style.setProperty('--tc', TRACK_COLOR[t.id]);
+      seg.dataset.track = t.id;
+      seg.dataset.rank = r;
+      seg.style.cursor = 'pointer';
       seg.title = t.name + ' · 装等 ' + r + (equippedIlvls.indexOf(r) >= 0 ? '（方案已选）' : '');
       bar.appendChild(seg);
     });
@@ -1268,10 +1306,15 @@ function renderPlansView() {
     es.appendChild(el('div', 'help-text', '点击右上角「＋ 新建」创建第一个方案。'));
     return;
   }
-  plans.forEach(function (p) {
+  // 收藏方案置顶，其余保持原有顺序
+  var ordered = plans.slice().sort(function (a, b) {
+    var fa = a.favorite ? 1 : 0, fb = b.favorite ? 1 : 0;
+    return fb - fa;
+  });
+  ordered.forEach(function (p) {
     var stats = planStats(p.slots);
     var score = computeScore(p, stats);
-    var card = el('div', 'plan-card' + (p.id === currentId ? ' current' : ''));
+    var card = el('div', 'plan-card' + (p.id === currentId ? ' current' : '') + (p.favorite ? ' is-fav' : ''));
     var head = el('div', 'pc-head');
     var nameWrap = el('div', 'pc-name');
     var nameBtn = el('button', '', p.name + (p.dirty ? ' *' : ''));
@@ -1293,6 +1336,11 @@ function renderPlansView() {
 
     var actions = el('div', 'pc-actions');
     var cur = p.id === currentId;
+    // 收藏（星标）：标记常用方案并置顶
+    var fav = el('button', 'small fav-btn' + (p.favorite ? ' on' : ''), p.favorite ? '★ 已收藏' : '☆ 收藏');
+    fav.dataset.favId = p.id;
+    fav.title = p.favorite ? '取消收藏' : '收藏并置顶';
+    actions.appendChild(fav);
     var openBtn = el('button', 'small', cur ? '打开' : '切换到此方案');
     openBtn.dataset.openId = p.id;
     actions.appendChild(openBtn);
@@ -1505,7 +1553,7 @@ function renderDataView() {
   db.appendChild(diagCard('info', '装等口径统一 334', '所有装备装等统一采用 KeystoneLoot 神话轨道最高装等 334，不采用 MythicDrake 快照中的 344 等数值（口径不一致）。金多赞迷宫兑换装备同样按神话轨道最高 334 记录。'));
   db.appendChild(diagCard('warn', '金多赞 29 件属性数值未公开', '金多赞迷宫 29 件装备的属性数值全网未公开，已按 Icy Veins 权威规则标注副属性组合（不含数值），未做任何编造。数据中该部分条目以「副属性组合已标注，数值未公开」显式标注。'));
   db.appendChild(diagCard('info', '触发属性不做精确模拟', '饰品触发属性（statCombo / triggerStats）仅作「是否携带触发词条」提示，不模拟 RPPM 触发概率，不给出编造的精确数值。'));
-  db.appendChild(diagCard('info', '制造业装备覆盖 15 件（已核实）',
+  db.appendChild(diagCard('info', '制造业装备覆盖 ' + D.items.filter(function (it) { return it.sourceType === 'crafted'; }).length + ' 件（已核实）',
     '通过潮汐火花（Spark of Tides）配方清单核实 15 件制造业装备并单独归类；另有 15 件同系列配方（如以太流明腕带、奥纹护腕）公开数据库只提供基础品级属性（物品等级 197），与本工具统一的 334 口径不可直接比较，暂未收录，避免给出误导性的属性对比。'));
   db.appendChild(diagCard('info', '地下堡仅收录金多赞神话装备',
     '按要求，地下堡来源只保留金多赞迷宫瓦杜兑换的神话轨道装备（38 件，已归类为「金多赞迷宫」），不收录其他地下堡层级奖励。'));
@@ -1929,6 +1977,16 @@ function renamePlan(id) {
     toast('已重命名', 'ok');
     return true;
   });
+}
+// 收藏切换：收藏方案在列表中置顶
+function toggleFavorite(id) {
+  var p = getPlan(id);
+  if (!p) return;
+  p.favorite = !p.favorite;
+  p.dirty = true;
+  persistPlans();
+  renderAll();
+  toast(p.favorite ? '已收藏「' + p.name + '」并置顶' : '已取消收藏「' + p.name + '」', 'ok');
 }
 function copyPlan(id) {
   var p = getPlan(id);
@@ -2800,6 +2858,18 @@ function bindEvents() {
     if (currentPlan()) { currentPlan().specId = this.value; currentPlan().dirty = true; }
     renderAll();
   });
+  // 侧栏轨道刻度：点击即把目标档位切到该轨道（重设计后恢复此联动）
+  if ($('sideTrackViz')) $('sideTrackViz').addEventListener('click', function (e) {
+    var seg = e.target.closest('.track-seg');
+    if (!seg || !seg.dataset.track) return;
+    var tk = seg.dataset.track;
+    state.targetTrack = tk;
+    var p0 = currentPlan();
+    if (p0) { p0.targetTrack = tk; p0.dirty = true; }
+    if ($('targetTrackSel')) $('targetTrackSel').value = tk;
+    renderAll();
+    toast('目标档位已设为 ' + tk, 'ok');
+  });
   $('targetTrackSel').addEventListener('change', function () {
     state.targetTrack = this.value;
     if (currentPlan()) { currentPlan().targetTrack = this.value; currentPlan().dirty = true; }
@@ -3031,6 +3101,8 @@ function bindEvents() {
     }
     var sh = e.target.closest('[data-share-id]');
     if (sh) { sharePlan(sh.dataset.shareId); return; }
+    var fv = e.target.closest('[data-fav-id]');
+    if (fv) { toggleFavorite(fv.dataset.favId); return; }
     var dl = e.target.closest('[data-del-id]');
     if (dl) { deletePlan(dl.dataset.delId); return; }
   });
@@ -3237,6 +3309,7 @@ window.WOWPlanner = {
     saveCurrent: saveCurrent, switchPlan: switchPlan, switchView: switchView,
     createPlanFlow: createPlanFlow, computeStats: planStats, computeScore: computeScore,
     poolForSpec: poolForSpec, classIdForSpec: classIdForSpec, classAllowsItem: classAllowsItem,
+    DIM_WEIGHTS: DIM_WEIGHTS, planStats: planStats,
     buildSimcString: buildSimcString, parseSimcString: parseSimcString, simcExportCurrent: simcExportCurrent, simcImportDialog: simcImportDialog,
     CLASS_ARMOR: CLASS_ARMOR, CLASS_WEAPONS: CLASS_WEAPONS, SOURCES: SOURCES, SOURCES_LENGTH: SOURCES.length,
     getItem: getItem, filters: filters, renderAll: renderAll,
