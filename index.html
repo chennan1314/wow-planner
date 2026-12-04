@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>魔兽世界 12.1.5 第二赛季 · 配装工作台</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230d1117%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2716%27 text-anchor=%27middle%27 fill=%27%2338bdf8%27%3E%E2%9A%94%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="css/style.css?v=20261204e">
+<link rel="stylesheet" href="css/style.css?v=20261204f">
 </head>
 <body>
 <div class="app">
@@ -255,6 +255,11 @@
     <div class="panel">
       <h2>方案管理 <span class="count-chip" id="planCountLabel"></span></h2>
       <div class="note" style="margin-top:-6px;margin-bottom:12px" id="planCapacityNote"></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px">
+        <button class="small" id="btnSimcExport">导出 SimC 字符串</button>
+        <button class="small" id="btnSimcImport">从 SimC 导入</button>
+        <span class="help-text" style="align-self:center">可与 SimulationCraft / Raidbots / 插件导出互通</span>
+      </div>
       <div class="plan-grid" id="planGrid"></div>
     </div>
   </section>
@@ -359,6 +364,25 @@
   </div>
 </div>
 
+<!-- SimC 导入 / 导出弹窗 -->
+<div class="modal-overlay" id="simcModal">
+  <div class="modal" role="dialog" aria-modal="true" style="max-width:620px">
+    <div class="modal-head">
+      <div class="mh-title" id="simcTitle">SimC 导入 / 导出</div>
+      <button class="modal-close" id="simcClose" aria-label="关闭">×</button>
+    </div>
+    <div class="modal-body">
+      <p class="note" id="simcHint" style="margin-top:0"></p>
+      <textarea id="simcText" rows="14" spellcheck="false"
+        style="width:100%;box-sizing:border-box;background:var(--panel-3);color:var(--text-1);border:1px solid var(--border);border-radius:8px;padding:10px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;line-height:1.5;resize:vertical"></textarea>
+    </div>
+    <div class="cb-actions">
+      <button class="small" id="simcAction2">复制</button>
+      <button class="small primary" id="simcAction1">确定</button>
+    </div>
+  </div>
+</div>
+
 <!-- 新建 / 重命名方案弹窗 -->
 <div class="modal-overlay" id="formModal">
   <div class="modal" role="dialog" aria-modal="true" style="max-width:440px">
@@ -378,7 +402,7 @@
 
 <div class="toast-wrap" id="toastWrap"></div>
 
-<script src="real_data.js?v=20261204e"></script>
-<script src="js/app.js?v=20261204e"></script>
+<script src="real_data.js?v=20261204f"></script>
+<script src="js/app.js?v=20261204f"></script>
 </body>
 </html>

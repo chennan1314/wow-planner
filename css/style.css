@@ -968,3 +968,10 @@ a:hover { text-decoration: underline; }
 /* 绑定类型标签 */
 .badge.boe { color: #ffcf6b; border-color: rgba(255,207,107,.45); background: rgba(255,207,107,.10); }
 .badge.warband { color: #9ad7ff; border-color: rgba(154,215,255,.4); background: rgba(154,215,255,.10); }
+
+/* 换装属性增量 */
+.item-row-delta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 2px; }
+.item-row-delta .delta-label { font-size: 11px; color: var(--dim); }
+.item-row-delta .delta { font-size: 11px; font-variant-numeric: tabular-nums; padding: 1px 6px; border-radius: 6px; }
+.item-row-delta .delta.up { color: #63d08a; background: rgba(99,208,138,.10); }
+.item-row-delta .delta.down { color: #ef7b7b; background: rgba(239,123,123,.10); }

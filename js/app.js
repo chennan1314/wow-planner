@@ -2079,6 +2079,8 @@ function renderItemList() {
 
   var currentIds = {};
   if (p) SLOTS.forEach(function (sl) { for (var i = 0; i < sl.count; i++) { var v = p.slots[sl.key + '_' + i]; if (v) currentIds[String(v)] = 1; } });
+  // 当前槽位已装备物品，用于「换装属性增量」对比
+  var equippedItem = (p && activeSlot && p.slots[activeSlot]) ? getItem(p.slots[activeSlot]) : null;
 
   items.forEach(function (it) {
     var row = el('div', 'item-row' + (currentIds[String(it.id)] ? ' selected' : ''));
@@ -2116,6 +2118,12 @@ function renderItemList() {
     }
     content.appendChild(detail);
 
+    // 换装增量：与当前槽位已装备对比（与主流配装站的「升级评估」一致）
+    if (equippedItem && equippedItem.id !== it.id && hasRealStats(it) && hasRealStats(equippedItem)) {
+      var dEl = buildDeltaLine(equippedItem, it);
+      if (dEl) content.appendChild(dEl);
+    }
+
     var meta = el('div', 'item-row-meta');
     var sdef = SOURCES.filter(function (s) { return s.id === it.sourceType; })[0] || { cls: '' };
     meta.appendChild(el('span', 'badge ' + sdef.cls, SOURCE_LABEL[it.sourceType] || it.sourceType));
@@ -2138,6 +2146,27 @@ function hasRealStats(it) {
   if ((s.primary || 0) > 0 || (s.stamina || 0) > 0) return true;
   return SUB_STATS.some(function (k) { return (s[k] || 0) > 0; });
 }
+// 换装增量行：展示相对当前装备的属性差值，帮助判断是否值得换
+function buildDeltaLine(base, cand) {
+  var a = base.stats || {}, b = cand.stats || {};
+  var rows = [
+    ['主属性', 'primary'], ['耐力', 'stamina'],
+    ['暴击', 'crit'], ['急速', 'haste'], ['精通', 'mastery'], ['全能', 'versatility']
+  ];
+  var parts = [];
+  rows.forEach(function (r) {
+    var d = (Number(b[r[1]]) || 0) - (Number(a[r[1]]) || 0);
+    if (!d) return;
+    var span = el('span', 'delta ' + (d > 0 ? 'up' : 'down'), r[0] + ' ' + (d > 0 ? '+' : '') + fmt(d));
+    parts.push(span);
+  });
+  if (!parts.length) return null;
+  var line = el('div', 'item-row-delta');
+  line.appendChild(el('span', 'delta-label', '较当前'));
+  parts.forEach(function (x) { line.appendChild(x); });
+  return line;
+}
+
 function statPill(label, val, cls) {
   var p = el('span', 'stat-pill ' + cls);
   p.appendChild(el('span', 'pill-dot', ''));
@@ -2493,6 +2522,97 @@ function planToExport(p) {
     score: p.score, exportedAt: Date.now(),
   };
 }
+
+/* ==========================================================================
+ * SimC 字符串导入 / 导出（与 SimulationCraft / Raidbots / 插件导出格式互通）
+ * 格式示例：head=,id=268219,bonus_id=12846
+ * ========================================================================*/
+var SIMC_SLOT_MAP = {
+  head: 'head_0', neck: 'neck_0', shoulder: 'shoulder_0', back: 'back_0',
+  chest: 'chest_0', wrist: 'wrist_0', hands: 'hands_0', waist: 'waist_0',
+  legs: 'legs_0', feet: 'feet_0',
+  finger1: 'finger_0', finger2: 'finger_1',
+  trinket1: 'trinket_0', trinket2: 'trinket_1',
+  main_hand: 'mainHand_0', off_hand: 'offHand_0'
+};
+var SIMC_REV = {};
+Object.keys(SIMC_SLOT_MAP).forEach(function (k) { SIMC_REV[SIMC_SLOT_MAP[k]] = k; });
+
+function buildSimcString(plan) {
+  var lines = [];
+  var clsName = plan.classId && D.classMap[plan.classId] ? D.classMap[plan.classId] : '';
+  var specName = plan.specId && D.specMap[plan.specId] ? D.specMap[plan.specId] : '';
+  lines.push('# wow-planner 方案：' + (plan.name || '未命名') + (clsName ? ' · ' + clsName : '') + (specName ? ' · ' + specName : ''));
+  lines.push('# 仅导出装备，属性/天赋需在 SimC 中按专精补齐');
+  SLOTS.forEach(function (sl) {
+    for (var i = 0; i < sl.count; i++) {
+      var key = sl.key + '_' + i;
+      var id = plan.slots[key];
+      if (!id) continue;
+      var simcKey = SIMC_REV[key];
+      if (!simcKey) continue;
+      lines.push(simcKey + '=,id=' + id);
+    }
+  });
+  return lines.join('\n');
+}
+
+function parseSimcString(text) {
+  var out = {};
+  var unknown = [];
+  String(text || '').split(/\r?\n/).forEach(function (line) {
+    var t = line.trim();
+    if (!t || t.charAt(0) === '#') return;
+    var eq = t.indexOf('=');
+    if (eq < 0) return;
+    var key = t.slice(0, eq).trim().toLowerCase();
+    var rest = t.slice(eq + 1);
+    var m = rest.match(/\bid\s*=\s*(\d+)/);
+    if (!m) return;
+    var slotKey = SIMC_SLOT_MAP[key];
+    if (!slotKey) { unknown.push(key); return; }
+    if (D.items.some(function (it) { return String(it.id) === m[1]; })) out[slotKey] = Number(m[1]);
+  });
+  return { slots: out, unknown: unknown };
+}
+
+var simcMode = 'export';
+function openSimcModal(mode, text, hint, onOk) {
+  simcMode = mode;
+  $('simcTitle').textContent = mode === 'export' ? '导出 SimC 字符串' : '从 SimC 导入';
+  $('simcHint').textContent = hint || '';
+  $('simcText').value = text || '';
+  $('simcText').readOnly = mode === 'export';
+  $('simcAction1').textContent = mode === 'export' ? '复制并关闭' : '导入为新方案';
+  $('simcAction2').textContent = mode === 'export' ? '关闭' : '取消';
+  simcCb = onOk || null;
+  $('simcModal').classList.add('open');
+}
+var simcCb = null;
+function closeSimcModal() { $('simcModal').classList.remove('open'); simcCb = null; }
+
+function simcExportCurrent() {
+  var p = currentPlan();
+  if (!p) { toast('当前没有方案可导出', 'err'); return; }
+  var txt = buildSimcString(p);
+  openSimcModal('export', txt, '已按 SimC 槽位格式导出当前方案；可直接粘贴到 SimulationCraft 的 profile 中使用。', null);
+}
+
+function simcImportDialog() {
+  openSimcModal('import', '', '粘贴 SimC / 插件导出的装备行（形如 head=,id=268219）。仅识别数据集中存在的物品。', function () {
+    var res = parseSimcString($('simcText').value);
+    var n = Object.keys(res.slots).length;
+    if (!n) { toast('未解析到可用装备，请检查格式或物品 ID', 'err'); return false; }
+    var p = newPlan('SimC 导入方案', '', '', D.tracks.length ? D.tracks[D.tracks.length - 1].id : '');
+    Object.keys(res.slots).forEach(function (k) { p.slots[k] = res.slots[k]; });
+    plans.unshift(p);
+    currentId = p.id;
+    persistPlans(); renderAll(); closeSimcModal();
+    toast('已导入 ' + n + ' 件装备' + (res.unknown.length ? '（忽略未知槽位 ' + res.unknown.length + ' 个）' : ''), 'ok');
+    return true;
+  });
+}
+
 function exportPlan() {
   var p = currentPlan();
   if (!p) { toast('当前没有方案可导出', 'err'); return; }
@@ -2637,6 +2757,25 @@ function bindEvents() {
   $('btnNewPlan').addEventListener('click', createPlanFlow);
   if ($('onboardCta')) $('onboardCta').addEventListener('click', createPlanFlow);
   $('btnExport').addEventListener('click', exportPlan);
+  if ($('btnSimcExport')) $('btnSimcExport').addEventListener('click', simcExportCurrent);
+  if ($('btnSimcImport')) $('btnSimcImport').addEventListener('click', simcImportDialog);
+  if ($('simcClose')) $('simcClose').addEventListener('click', closeSimcModal);
+  if ($('simcAction2')) $('simcAction2').addEventListener('click', function () {
+    if (simcMode === 'export' && navigator.clipboard) {
+      navigator.clipboard.writeText($('simcText').value).then(function () { toast('已复制到剪贴板', 'ok'); closeSimcModal(); },
+        function () { fallbackCopy($('simcText').value); closeSimcModal(); });
+    } else closeSimcModal();
+  });
+  if ($('simcAction1')) $('simcAction1').addEventListener('click', function () {
+    if (simcMode === 'export') {
+      if (navigator.clipboard) navigator.clipboard.writeText($('simcText').value).then(function () { toast('已复制到剪贴板', 'ok'); }, function () { fallbackCopy($('simcText').value); });
+      else fallbackCopy($('simcText').value);
+      closeSimcModal();
+      return;
+    }
+    if (simcCb) { if (simcCb() !== false) closeSimcModal(); }
+    else closeSimcModal();
+  });
   $('btnCopyShare').addEventListener('click', function () { sharePlan(); });
 
   // 顶部导入按钮挂在方案视图工具条（动态绑定一次）
@@ -3090,6 +3229,7 @@ window.WOWPlanner = {
     saveCurrent: saveCurrent, switchPlan: switchPlan, switchView: switchView,
     createPlanFlow: createPlanFlow, computeStats: planStats, computeScore: computeScore,
     poolForSpec: poolForSpec, classIdForSpec: classIdForSpec, classAllowsItem: classAllowsItem,
+    buildSimcString: buildSimcString, parseSimcString: parseSimcString, simcExportCurrent: simcExportCurrent, simcImportDialog: simcImportDialog,
     CLASS_ARMOR: CLASS_ARMOR, CLASS_WEAPONS: CLASS_WEAPONS,
     getItem: getItem, filters: filters, renderAll: renderAll,
     equipItem: equipItem, unequipSlot: unequipSlot,
