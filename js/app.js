@@ -51,10 +51,10 @@ var SOURCES = [
   { id: 'labyrinth', name: '金多赞迷宫', cls: 'src-labyrinth' },
   { id: 'crafted',   name: '制造业',     cls: 'src-crafted' },
   { id: 'pvp',       name: 'PvP',       cls: 'src-pvp' },
-  { id: 'world',     name: '来源未标注', cls: 'src-world' },
+  { id: 'other',     name: '其他',       cls: 'src-other' },
 ];
-var SOURCE_LABEL = { raid: '团本', mplus: '大秘境', catalyst: '化生台', labyrinth: '金多赞', crafted: '制造业', pvp: 'PvP', world: '未标注' };
-var SOURCE_SHORT = { raid: '团本', mplus: '大秘境', catalyst: '化生台', labyrinth: '金多赞', crafted: '制造业', pvp: 'PvP', world: '未标注' };
+var SOURCE_LABEL = { raid: '团本', mplus: '大秘境', catalyst: '化生台', labyrinth: '金多赞', crafted: '制造业', pvp: 'PvP', other: '其他' };
+var SOURCE_SHORT = { raid: '团本', mplus: '大秘境', catalyst: '化生台', labyrinth: '金多赞', crafted: '制造业', pvp: 'PvP', other: '其他' };
 
 // —— 属性语义（名称与颜色全站统一）——
 var STAT_META = {
@@ -1571,7 +1571,7 @@ function sourceDesc(id) {
     labyrinth: '9 房间、难度 1–11；瓦杜用神话灵魂残片兑换 Myth 2/6 装备，另有 5 级珍玩与手部附魔。',
     crafted: '使用潮汐火花（Spark of Tides）经专业制造的装备，基础装等 292–305，可用纹章与晋升毒液石继续提升；可按需选择部位与副属性。',
     pvp: '烈毒候选者与烈毒角斗士装备，来自 PvP 赛季奖励与征服点兑换。',
-    world: '公开数据源未提供获取途径的装备（兜底分类），已在明细中标注「未标注来源」。',
+    other: '非赛季主线的少量装备：奥杜尔时光漫游、暗月马戏团、地下堡饰品等，已在明细中标注具体出处。',
   }[id] || '';
 }
 

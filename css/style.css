@@ -983,3 +983,7 @@ a:hover { text-decoration: underline; }
 /* 制造业来源配色 */
 .source-tag.src-crafted.on { color: #ffb26b; border-color: #ffb26b; background: rgba(255,178,107,.10); }
 .badge.src-crafted { color: #ffb26b; border-color: rgba(255,178,107,.4); background: rgba(255,178,107,.10); }
+
+/* 其他来源配色 */
+.source-tag.src-other.on { color: #a8b6c9; border-color: #a8b6c9; background: rgba(168,182,201,.10); }
+.badge.src-other { color: #a8b6c9; border-color: rgba(168,182,201,.4); background: rgba(168,182,201,.10); }
