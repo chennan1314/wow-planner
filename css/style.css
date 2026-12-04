@@ -979,3 +979,7 @@ a:hover { text-decoration: underline; }
 /* PvP 来源配色 */
 .source-tag.src-pvp.on { color: #ff8fb0; border-color: #ff8fb0; background: rgba(255,143,176,.10); }
 .badge.src-pvp { color: #ff8fb0; border-color: rgba(255,143,176,.4); background: rgba(255,143,176,.10); }
+
+/* 制造业来源配色 */
+.source-tag.src-crafted.on { color: #ffb26b; border-color: #ffb26b; background: rgba(255,178,107,.10); }
+.badge.src-crafted { color: #ffb26b; border-color: rgba(255,178,107,.4); background: rgba(255,178,107,.10); }

@@ -49,11 +49,12 @@ var SOURCES = [
   { id: 'mplus',     name: '大秘境',     cls: 'src-mplus' },
   { id: 'catalyst',  name: '兑换（化生台）', cls: 'src-catalyst' },
   { id: 'labyrinth', name: '金多赞迷宫', cls: 'src-labyrinth' },
+  { id: 'crafted',   name: '制造业',     cls: 'src-crafted' },
   { id: 'pvp',       name: 'PvP',       cls: 'src-pvp' },
   { id: 'world',     name: '来源未标注', cls: 'src-world' },
 ];
-var SOURCE_LABEL = { raid: '团本', mplus: '大秘境', catalyst: '化生台', labyrinth: '金多赞', pvp: 'PvP', world: '未标注' };
-var SOURCE_SHORT = { raid: '团本', mplus: '大秘境', catalyst: '化生台', labyrinth: '金多赞', pvp: 'PvP', world: '未标注' };
+var SOURCE_LABEL = { raid: '团本', mplus: '大秘境', catalyst: '化生台', labyrinth: '金多赞', crafted: '制造业', pvp: 'PvP', world: '未标注' };
+var SOURCE_SHORT = { raid: '团本', mplus: '大秘境', catalyst: '化生台', labyrinth: '金多赞', crafted: '制造业', pvp: 'PvP', world: '未标注' };
 
 // —— 属性语义（名称与颜色全站统一）——
 var STAT_META = {
@@ -1504,8 +1505,12 @@ function renderDataView() {
   db.appendChild(diagCard('info', '装等口径统一 334', '所有装备装等统一采用 KeystoneLoot 神话轨道最高装等 334，不采用 MythicDrake 快照中的 344 等数值（口径不一致）。金多赞迷宫兑换装备同样按神话轨道最高 334 记录。'));
   db.appendChild(diagCard('warn', '金多赞 29 件属性数值未公开', '金多赞迷宫 29 件装备的属性数值全网未公开，已按 Icy Veins 权威规则标注副属性组合（不含数值），未做任何编造。数据中该部分条目以「副属性组合已标注，数值未公开」显式标注。'));
   db.appendChild(diagCard('info', '触发属性不做精确模拟', '饰品触发属性（statCombo / triggerStats）仅作「是否携带触发词条」提示，不模拟 RPPM 触发概率，不给出编造的精确数值。'));
-  db.appendChild(diagCard('warn', '制造业 / 地下堡 / 梦魇狩猎装备暂未收录',
-    '本赛季这些来源的装备（如潮汐制造 Spark of Tides 系列、地下堡层级奖励、梦魇狩猎宝箱装备）在当前数据集中为 0 件，公开数据源未提供可直接核验的完整清单，因此工具不提供这些来源的筛选，也不编造条目。'));
+  db.appendChild(diagCard('info', '制造业装备覆盖 15 件（已核实）',
+    '通过潮汐火花（Spark of Tides）配方清单核实 15 件制造业装备并单独归类；另有 15 件同系列配方（如以太流明腕带、奥纹护腕）公开数据库只提供基础品级属性（物品等级 197），与本工具统一的 334 口径不可直接比较，暂未收录，避免给出误导性的属性对比。'));
+  db.appendChild(diagCard('info', '地下堡仅收录金多赞神话装备',
+    '按要求，地下堡来源只保留金多赞迷宫瓦杜兑换的神话轨道装备（38 件，已归类为「金多赞迷宫」），不收录其他地下堡层级奖励。'));
+  db.appendChild(diagCard('warn', '梦魇狩猎装备未收录',
+    '梦魇狩猎宝箱装备在本赛季为可选来源，按要求不纳入本工具；如需可后续单独补充。'));
   db.appendChild(diagCard('info', '装绑 / 战团绑定已标注',
     '按装备绑定方式标注「装绑（装备后绑定）」与「战团绑定」。团本中通过战团绑定或装绑产出的装备仍需按团本归类，绑定只是获取后的交易属性，不等于来源。'));
   db.appendChild(diagCard('info', '宝石 / 附魔数值未在数据源中提供', '数据源仅提供附魔 ID 清单与装备宝石槽数量，未提供宝石、附魔的具体属性数值。方案中宝石、附魔可登记与管理，但其属性贡献不做无依据的精确化，避免误导。'));
@@ -1564,6 +1569,7 @@ function sourceDesc(id) {
     mplus: '8 个大秘境的掉落装备。',
     catalyst: '化生台套装物品（65 件）。',
     labyrinth: '9 房间、难度 1–11；瓦杜用神话灵魂残片兑换 Myth 2/6 装备，另有 5 级珍玩与手部附魔。',
+    crafted: '使用潮汐火花（Spark of Tides）经专业制造的装备，基础装等 292–305，可用纹章与晋升毒液石继续提升；可按需选择部位与副属性。',
     pvp: '烈毒候选者与烈毒角斗士装备，来自 PvP 赛季奖励与征服点兑换。',
     world: '公开数据源未提供获取途径的装备（兜底分类），已在明细中标注「未标注来源」。',
   }[id] || '';
