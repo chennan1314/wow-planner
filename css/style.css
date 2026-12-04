@@ -956,3 +956,11 @@ a:hover { text-decoration: underline; }
   background: rgba(74,158,255,.12); border: 1px solid rgba(74,158,255,.35);
   cursor: help;
 }
+
+/* 来源筛选：未选中变淡、选中加勾，明确多选状态 */
+.filter-hint { margin-left: 8px; font-size: 11px; font-weight: 400; color: var(--dim); }
+.filter-hint.has-pick { color: var(--accent); }
+.source-tag { opacity: .62; }
+.source-tag:hover { opacity: .85; }
+.source-tag.on { opacity: 1; box-shadow: 0 0 0 1px currentColor inset; }
+.source-tag .st-check { font-size: 11px; font-weight: 700; }

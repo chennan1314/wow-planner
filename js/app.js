@@ -1172,8 +1172,23 @@ function renderSourceFilters() {
     tag.dataset.src = s.id;
     tag.appendChild(el('span', '', s.name));
     tag.appendChild(el('span', 'st-count', ' ' + n + ' 件'));
+    // 选中态加勾选标记，避免与未选中混淆
+    if (on) tag.insertBefore(el('span', 'st-check', '✓'), tag.firstChild);
     box.appendChild(tag);
   });
+  // 明确告知当前是「全部来源」还是「已多选来源」
+  var hint = $('sourceFilterHint');
+  if (hint) {
+    if (!filters.sources.length) {
+      hint.textContent = '可多选 · 当前显示全部来源';
+      hint.classList.remove('has-pick');
+    } else {
+      var picked = SOURCES.filter(function (s) { return filters.sources.indexOf(s.id) >= 0; })
+        .map(function (s) { return s.name; });
+      hint.textContent = '已选 ' + picked.length + ' 个：' + picked.join(' + ');
+      hint.classList.add('has-pick');
+    }
+  }
 }
 function renderSideTracks() {
   var box = $('sideTrackViz'); clear(box);
